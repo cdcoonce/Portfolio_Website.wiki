@@ -5,6 +5,8 @@ _Last 50 commits — grouped by conventional commit type._
 
 ### Features
 
+- **2026-07-04** `1318e53f` — dual View Dashboard / View Repository buttons on WAGA card
+- **2026-07-04** `3d98b887` — point WAGA card to live dashboard
 - **2026-07-03** `2cd261b9` — sidebar filtering + reworked contact from updated design
 - **2026-07-03** `5c451adf` — restore 12 migration-dropped projects + add WAGA and Ames
 - **2026-07-03** `11e2483a` — collector + adopt live source-of-truth KPIs
@@ -38,6 +40,7 @@ _Last 50 commits — grouped by conventional commit type._
 
 ### Style
 
+- **2026-07-04** `6f786eb5` — make both WAGA card buttons the same black fill
 - **2026-07-03** `b504d7bd` — prettier + stylelint fixes for work-filter and rail CSS
 - **2026-07-03** `59244b39` — prettier-format metrics.json and cron doc
 - **2026-07-02** `99ecdd46` — run Prettier on afk-cockpit/index.html
@@ -57,9 +60,6 @@ _Last 50 commits — grouped by conventional commit type._
 - **2026-05-31** `ffc5e3c1` — refresh data 2026-05-31 [pipeline run 59ae6511-d88e-41bf-a389-dc83a0d61690]
 - **2026-05-30** `9d484635` — refresh data 2026-05-30 [pipeline run f0598861-3022-4952-8cfa-04f0e6b95c91]
 - **2026-05-29** `ca31c78f` — refresh data 2026-05-29 [pipeline run e48da56b-484b-4f78-b9c3-ea8cc7c271e5]
-- **2026-05-28** `b01e1f06` — refresh data 2026-05-28 [pipeline run fe6b9e20-ae92-441d-81ea-648cf45be4fc]
-- **2026-05-27** `f7f961ad` — refresh data 2026-05-27 [pipeline run 55216635-e865-471b-acfa-0b0d67c97f74]
-- **2026-05-26** `e24943d0` — refresh data 2026-05-26 [pipeline run b8a7dc4e-ada4-49a9-b834-3f50c9160658]
 
 ### CI/CD
 
