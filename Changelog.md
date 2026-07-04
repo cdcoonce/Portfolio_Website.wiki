@@ -60,7 +60,6 @@ _Last 50 commits — grouped by conventional commit type._
 - **2026-05-28** `b01e1f06` — refresh data 2026-05-28 [pipeline run fe6b9e20-ae92-441d-81ea-648cf45be4fc]
 - **2026-05-27** `f7f961ad` — refresh data 2026-05-27 [pipeline run 55216635-e865-471b-acfa-0b0d67c97f74]
 - **2026-05-26** `e24943d0` — refresh data 2026-05-26 [pipeline run b8a7dc4e-ada4-49a9-b834-3f50c9160658]
-- **2026-05-25** `acb7e871` — refresh data 2026-05-25 [pipeline run 5e27a427-4f6b-4629-9383-d79435683476]
 
 ### CI/CD
 
@@ -70,6 +69,7 @@ _Last 50 commits — grouped by conventional commit type._
 
 ### Other
 
+- **2026-07-04** `ec1e1f1c` — site: bio copy insight -> insights
 - **2026-07-04** `d2e72733` — site: full Clearway title in hero tagline; bump tools metric to 18
 - **2026-07-04** `ca8a00af` — site: update Clearway role title and modernize Skills & Tools section
 - **2026-07-04** `abf649a3` — Update resume: modernize Tools & Skills (add data stack, Streamlit, Cortex, CI/CD, Lambda)
