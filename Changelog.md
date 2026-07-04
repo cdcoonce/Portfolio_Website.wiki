@@ -62,10 +62,6 @@ _Last 50 commits — grouped by conventional commit type._
 - **2026-05-26** `e24943d0` — refresh data 2026-05-26 [pipeline run b8a7dc4e-ada4-49a9-b834-3f50c9160658]
 - **2026-05-25** `acb7e871` — refresh data 2026-05-25 [pipeline run 5e27a427-4f6b-4629-9383-d79435683476]
 - **2026-05-24** `4f450cd6` — refresh data 2026-05-24 [pipeline run 3620869a-6748-456d-80b0-e3d3d29a30fc]
-- **2026-05-23** `c7974f21` — refresh data 2026-05-23 [pipeline run 3f40b3fb-b1be-481a-a305-dc7c20a4b4be]
-- **2026-05-22** `7a0ed83e` — refresh data 2026-05-22 [pipeline run c7e46a62-c7a7-44ad-b7ef-47371c7609ef]
-- **2026-05-21** `abbdf60c` — refresh data 2026-05-21 [pipeline run 39b2b82e-39e5-4af4-9563-4904a695fa8c]
-- **2026-05-20** `813aaccc` — refresh data 2026-05-20 [pipeline run 81b4983a-c1a3-498f-ac99-77a2f9befb8a]
 
 ### CI/CD
 
@@ -75,6 +71,10 @@ _Last 50 commits — grouped by conventional commit type._
 
 ### Other
 
+- **2026-07-04** `ca8a00af` — site: update Clearway role title and modernize Skills & Tools section
+- **2026-07-04** `abf649a3` — Update resume: modernize Tools & Skills (add data stack, Streamlit, Cortex, CI/CD, Lambda)
+- **2026-07-04** `9681f07e` — Update resume: ASU degree conferred (drop 'Expected')
+- **2026-07-04** `9e5a0589` — Update resume: Clearway title now Analyst / Solutions Architect (drop intern)
 - **2026-07-03** `4e803a6e` — Merge pull request #125 from cdcoonce/dev
 - **2026-07-03** `408bc15c` — Merge pull request #124 from cdcoonce/dev
 - **2026-07-02** `b92dcf78` — Merge pull request #122 from cdcoonce/feature/afk-cockpit-dashboard
