@@ -5,13 +5,26 @@ _Last 50 commits — grouped by conventional commit type._
 
 ### Features
 
+- **2026-07-03** `11e2483a` — collector + adopt live source-of-truth KPIs
+- **2026-07-03** `e765b739` — swap afk hero for family-matched SVG cockpit
+- **2026-07-03** `056e43ff` — link featured CTA to repos; real preset chips
+- **2026-07-03** `bc9c8a03` — rotate featured spotlight through four projects
+- **2026-07-03** `8bfcac70` — wire LinkedIn links + headshots, add Chris Allard
+- **2026-07-03** `c40ffb44` — sharper Overview stats (analytics-engineer profile)
+- **2026-07-03** `71423067` — feature AFK project, fix Clearway tenure, add clickable testimonial avatars
+- **2026-07-03** `e8dcc80d` — rebuild portfolio as tabbed Astro + React site
 - **2026-07-02** `aadee763` — add AFK Cockpit dashboard project
-- **2026-04-12** `ad039ba0` — auto-updating wiki system (#121)
 
 ### Bug Fixes
 
+- **2026-07-03** `ddee9e0b` — uniform green cockpit bars, drop gold accent
+- **2026-07-03** `b1cc2dae` — include professional experience in Ask AI system prompt
+- **2026-07-03** `02ff17bc` — correct Clearway start date to May 2025
 - **2026-07-02** `900d5304` — stop prose text from breaking the marker parser
-- **2026-04-12** `12ed2ef1` — fetch full git history in check job
+
+### Refactoring
+
+- **2026-07-03** `f909cbee` — data-driven cockpits from metrics.json
 
 ### Tests
 
@@ -19,15 +32,20 @@ _Last 50 commits — grouped by conventional commit type._
 
 ### Documentation
 
-- **2026-04-13** `97f858f8` — write comprehensive prose for all wiki pages
+- **2026-07-03** `ad775c15` — rebuild wiki for the Astro architecture; remove retired vanilla source
 
 ### Style
 
+- **2026-07-03** `59244b39` — prettier-format metrics.json and cron doc
 - **2026-07-02** `99ecdd46` — run Prettier on afk-cockpit/index.html
-- **2026-04-12** `0c57f0c6` — format dashboard/index.html with prettier
 
 ### Chores
 
+- **2026-07-03** `4e2511e2` — dedupe launchd plist, keep reverse-DNS one
+- **2026-07-03** `7a3e17af` — launchd agent + doc for weekly KPI refresh
+- **2026-07-03** `1187238f` — weekly launchd job for the KPI collector
+- **2026-07-03** `ab3b6abb` — point vault CTA at github.com/cdcoonce/second-brain
+- **2026-07-03** `593ef556` — remove retired top-level pages (index.html, projects.html, 404.html)
 - **2026-06-04** `4ee96fe3` — refresh data 2026-06-04 [pipeline run e0d0d1b3-35fb-464b-aa90-90bc7d6c3d52]
 - **2026-06-03** `4c85c54d` — refresh data 2026-06-03 [pipeline run f10a65f4-d417-498f-bd52-eba2f74f566f]
 - **2026-06-02** `0b6d9745` — refresh data 2026-06-02 [pipeline run f0b5055f-7474-43c4-b94c-4c5c7db05a2c]
@@ -49,31 +67,16 @@ _Last 50 commits — grouped by conventional commit type._
 - **2026-05-17** `7c78a181` — refresh data 2026-05-17 [pipeline run 4f9e69d8-0526-44af-8098-91649ee34b11]
 - **2026-05-16** `9510d41d` — refresh data 2026-05-16 [pipeline run 3361b3f6-640c-4e58-9622-c6e012d7a231]
 - **2026-05-15** `008ebe5a` — refresh data 2026-05-15 [pipeline run 9c0f952a-f409-4692-adb3-014384f51073]
-- **2026-05-14** `1c9e4932` — refresh data 2026-05-14 [pipeline run 81055b93-009e-4c79-8f80-b30ed3e784fc]
-- **2026-05-13** `851f40d8` — refresh data 2026-05-13 [pipeline run b9743198-ecd2-47a1-9d3b-eca852529347]
-- **2026-05-12** `3bed0c34` — refresh data 2026-05-12 [pipeline run 9ece937f-8ae9-437e-9e03-1330dd0d4ad9]
-- **2026-05-11** `44b6d34d` — refresh data 2026-05-11 [pipeline run b5d92c2a-459f-4f91-a126-6dab4e01ec1a]
-- **2026-05-10** `cc286ce7` — refresh data 2026-05-10 [pipeline run 590f2890-2698-4989-befb-7e79ff3cf1ea]
-- **2026-05-09** `e6196d9b` — refresh data 2026-05-09 [pipeline run 64667f9e-9e49-4ce6-b6da-33550aa6af46]
-- **2026-05-08** `7783b88b` — refresh data 2026-05-08 [pipeline run bc4ddcc9-d52d-4c18-a558-a46b01c6558e]
-- **2026-05-07** `f9a13092` — refresh data 2026-05-07 [pipeline run bd5f6cf6-ae85-4703-800a-c6edf67de593]
-- **2026-05-06** `7cffa89c` — refresh data 2026-05-06 [pipeline run df1fcb15-5266-4464-8087-b1d0ad2eba4b]
-- **2026-05-05** `534dac3c` — refresh data 2026-05-05 [pipeline run c4c70673-d91f-41f8-b838-532458fa5f34]
-- **2026-05-04** `6784b746` — refresh data 2026-05-04 [pipeline run 94f2b1d2-13f9-413f-9e6b-a67a5b7c17b6]
-- **2026-05-03** `feb311dd` — refresh data 2026-05-03 [pipeline run 6636233a-b70b-4931-8a70-a55ae7898bb7]
-- **2026-05-02** `26c24096` — ignore dashboard build artifacts in prettier
-- **2026-05-02** `66929310` — refresh data 2026-05-02 [pipeline run f3e053b1-c91c-4ef3-a971-bc3e7d02702c]
-- **2026-05-02** `ddbe4af8` — rebuild app from ac324934
-- **2026-05-02** `80e49e3f` — rebuild app from ac324934
-- **2026-05-02** `08eb2ef0` — rebuild app from ac324934
 
 ### CI/CD
 
+- **2026-07-03** `808c60c4` — auto-deploy dev branch to Cloudflare Pages staging
+- **2026-07-03** `a604f149` — bump Node to 22 (Astro 7 requires >=22.12)
 - **2026-07-02** `128851a1` — update workflow triggers from master to main
 
 ### Other
 
+- **2026-07-03** `408bc15c` — Merge pull request #124 from cdcoonce/dev
 - **2026-07-02** `b92dcf78` — Merge pull request #122 from cdcoonce/feature/afk-cockpit-dashboard
 - **2026-07-02** `36b3a7f7` — Merge remote-tracking branch 'origin/main' into feature/afk-cockpit-dashboard
-- **2026-04-12** `de76cad9` — Merge remote-tracking branch 'origin/master' into feat/auto-updating-wiki
 <!-- generated:end -->
