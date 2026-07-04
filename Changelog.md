@@ -5,6 +5,8 @@ _Last 50 commits — grouped by conventional commit type._
 
 ### Features
 
+- **2026-07-03** `2cd261b9` — sidebar filtering + reworked contact from updated design
+- **2026-07-03** `5c451adf` — restore 12 migration-dropped projects + add WAGA and Ames
 - **2026-07-03** `11e2483a` — collector + adopt live source-of-truth KPIs
 - **2026-07-03** `e765b739` — swap afk hero for family-matched SVG cockpit
 - **2026-07-03** `056e43ff` — link featured CTA to repos; real preset chips
@@ -36,11 +38,13 @@ _Last 50 commits — grouped by conventional commit type._
 
 ### Style
 
+- **2026-07-03** `b504d7bd` — prettier + stylelint fixes for work-filter and rail CSS
 - **2026-07-03** `59244b39` — prettier-format metrics.json and cron doc
 - **2026-07-02** `99ecdd46` — run Prettier on afk-cockpit/index.html
 
 ### Chores
 
+- **2026-07-03** `44f95363` — bump checkout and setup-node actions to v5
 - **2026-07-03** `4e2511e2` — dedupe launchd plist, keep reverse-DNS one
 - **2026-07-03** `7a3e17af` — launchd agent + doc for weekly KPI refresh
 - **2026-07-03** `1187238f` — weekly launchd job for the KPI collector
@@ -62,11 +66,6 @@ _Last 50 commits — grouped by conventional commit type._
 - **2026-05-22** `7a0ed83e` — refresh data 2026-05-22 [pipeline run c7e46a62-c7a7-44ad-b7ef-47371c7609ef]
 - **2026-05-21** `abbdf60c` — refresh data 2026-05-21 [pipeline run 39b2b82e-39e5-4af4-9563-4904a695fa8c]
 - **2026-05-20** `813aaccc` — refresh data 2026-05-20 [pipeline run 81b4983a-c1a3-498f-ac99-77a2f9befb8a]
-- **2026-05-19** `4fb802f5` — refresh data 2026-05-19 [pipeline run a3bc797d-a76e-451d-884a-071c246c56d9]
-- **2026-05-18** `ae573215` — refresh data 2026-05-18 [pipeline run f13cd343-99ce-4126-9d3b-a5997dec106c]
-- **2026-05-17** `7c78a181` — refresh data 2026-05-17 [pipeline run 4f9e69d8-0526-44af-8098-91649ee34b11]
-- **2026-05-16** `9510d41d` — refresh data 2026-05-16 [pipeline run 3361b3f6-640c-4e58-9622-c6e012d7a231]
-- **2026-05-15** `008ebe5a` — refresh data 2026-05-15 [pipeline run 9c0f952a-f409-4692-adb3-014384f51073]
 
 ### CI/CD
 
@@ -76,6 +75,7 @@ _Last 50 commits — grouped by conventional commit type._
 
 ### Other
 
+- **2026-07-03** `4e803a6e` — Merge pull request #125 from cdcoonce/dev
 - **2026-07-03** `408bc15c` — Merge pull request #124 from cdcoonce/dev
 - **2026-07-02** `b92dcf78` — Merge pull request #122 from cdcoonce/feature/afk-cockpit-dashboard
 - **2026-07-02** `36b3a7f7` — Merge remote-tracking branch 'origin/main' into feature/afk-cockpit-dashboard

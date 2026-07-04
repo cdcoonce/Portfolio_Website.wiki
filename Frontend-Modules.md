@@ -26,12 +26,12 @@ graph TD
     ProjectCard --> Tag
     ProjectCard --> Cockpit
     AskAI --> Button
-    Contact --> Button
     Experience --> Tag
     Overview --> Button
     Overview --> Tag
     Overview --> Cockpit
     Work --> ProjectCard
+    Work --> Button
 ```
 
 ## Astro Pages & Layouts
@@ -52,11 +52,11 @@ graph TD
 | `ProjectCard` | `src/components/ProjectCard.jsx` | `Tag`, `Cockpit` | — | Project card — image, date, title, description, tag row; links out |
 | `Tag` | `src/components/Tag.jsx` | — | — | Small pill tag used for skills and project technologies |
 | `AskAI` | `src/components/tabs/AskAI.jsx` | `Button`, `portfolio` | `useState`, `useEffect`, `useRef` | Ask AI tab — chat panel wired to the live Lambda assistant (rate limited) |
-| `Contact` | `src/components/tabs/Contact.jsx` | `Button` | — | Contact tab — prompt text + Email/LinkedIn/GitHub action buttons |
+| `Contact` | `src/components/tabs/Contact.jsx` | `portfolio` | — | Contact tab — prompt text + Email/LinkedIn/GitHub action buttons |
 | `Experience` | `src/components/tabs/Experience.jsx` | `Tag`, `portfolio` | — | Experience tab — role timeline + categorized skills/tools tags |
 | `Overview` | `src/components/tabs/Overview.jsx` | `Button`, `Tag`, `Cockpit`, `portfolio`, `featured`, `carousel` | `useState` | Overview tab — at-a-glance metrics grid + featured project spotlight |
 | `Testimonials` | `src/components/tabs/Testimonials.jsx` | `portfolio`, `carousel` | `useState` | Testimonials tab — single-quote carousel with dots and arrows |
-| `Work` | `src/components/tabs/Work.jsx` | `ProjectCard`, `portfolio` | — | Work tab — responsive grid of project cards |
+| `Work` | `src/components/tabs/Work.jsx` | `ProjectCard`, `Button`, `portfolio`, `work-filter` | `useState` | Work tab — responsive grid of project cards |
 
 ## Logic & Data Modules
 
@@ -67,5 +67,6 @@ Framework-free JavaScript under `src/lib/` and `src/data/`. The `lib` modules ar
 | `src/lib/carousel.js` | `nextIndex`, `prevIndex`, `initials` | Pure index math for wrap-around carousels (unit-tested) |
 | `src/lib/chat.js` | `RATE_LIMIT_CONFIG`, `LAMBDA_URL`, `isRateLimited`, `recordRequest`, `getRemainingRequests`, `renderAssistantMarkdown`, `sendMessage` | Ask-AI Lambda client — rate limiting, markdown rendering, `sendMessage` |
 | `src/lib/featured.js` | `featuredProjects` | `featured` module |
-| `src/data/portfolio.js` | `projects`, `skills`, `metrics`, `experience`, `testimonials`, `presetGroups`, `navItems` | Site data — projects, skills, metrics, experience, testimonials, navItems |
+| `src/lib/work-filter.js` | `WORK_FILTERS`, `matchesFilter`, `matchesQuery`, `filterProjects`, `countFor` | `work-filter` module |
+| `src/data/portfolio.js` | `projects`, `skills`, `metrics`, `contactMethods`, `experience`, `testimonials`, `presetGroups`, `navItems` | Site data — projects, skills, metrics, experience, testimonials, navItems |
 <!-- generated:end -->
