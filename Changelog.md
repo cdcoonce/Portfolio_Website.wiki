@@ -61,7 +61,6 @@ _Last 50 commits — grouped by conventional commit type._
 - **2026-05-27** `f7f961ad` — refresh data 2026-05-27 [pipeline run 55216635-e865-471b-acfa-0b0d67c97f74]
 - **2026-05-26** `e24943d0` — refresh data 2026-05-26 [pipeline run b8a7dc4e-ada4-49a9-b834-3f50c9160658]
 - **2026-05-25** `acb7e871` — refresh data 2026-05-25 [pipeline run 5e27a427-4f6b-4629-9383-d79435683476]
-- **2026-05-24** `4f450cd6` — refresh data 2026-05-24 [pipeline run 3620869a-6748-456d-80b0-e3d3d29a30fc]
 
 ### CI/CD
 
@@ -71,6 +70,7 @@ _Last 50 commits — grouped by conventional commit type._
 
 ### Other
 
+- **2026-07-04** `d2e72733` — site: full Clearway title in hero tagline; bump tools metric to 18
 - **2026-07-04** `ca8a00af` — site: update Clearway role title and modernize Skills & Tools section
 - **2026-07-04** `abf649a3` — Update resume: modernize Tools & Skills (add data stack, Streamlit, Cortex, CI/CD, Lambda)
 - **2026-07-04** `9681f07e` — Update resume: ASU degree conferred (drop 'Expected')
