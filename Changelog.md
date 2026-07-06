@@ -47,6 +47,9 @@ _Last 50 commits — grouped by conventional commit type._
 
 ### Chores
 
+- **2026-07-05** `f83e427c` — prettier-ignore the generated afk-cockpit dashboard snapshot
+- **2026-07-05** `b65c6bf8` — remove stale hand-built dashboard duplicate (served copy is public/afk-cockpit/)
+- **2026-07-05** `cdbac20a` — refresh dashboard snapshot
 - **2026-07-03** `44f95363` — bump checkout and setup-node actions to v5
 - **2026-07-03** `4e2511e2` — dedupe launchd plist, keep reverse-DNS one
 - **2026-07-03** `7a3e17af` — launchd agent + doc for weekly KPI refresh
@@ -55,20 +58,17 @@ _Last 50 commits — grouped by conventional commit type._
 - **2026-07-03** `593ef556` — remove retired top-level pages (index.html, projects.html, 404.html)
 - **2026-06-04** `4ee96fe3` — refresh data 2026-06-04 [pipeline run e0d0d1b3-35fb-464b-aa90-90bc7d6c3d52]
 - **2026-06-03** `4c85c54d` — refresh data 2026-06-03 [pipeline run f10a65f4-d417-498f-bd52-eba2f74f566f]
-- **2026-06-02** `0b6d9745` — refresh data 2026-06-02 [pipeline run f0b5055f-7474-43c4-b94c-4c5c7db05a2c]
-- **2026-06-01** `ab0c64e9` — refresh data 2026-06-01 [pipeline run 214ad0ce-eb96-4e59-b094-7a22e000cd23]
-- **2026-05-31** `ffc5e3c1` — refresh data 2026-05-31 [pipeline run 59ae6511-d88e-41bf-a389-dc83a0d61690]
-- **2026-05-30** `9d484635` — refresh data 2026-05-30 [pipeline run f0598861-3022-4952-8cfa-04f0e6b95c91]
-- **2026-05-29** `ca31c78f` — refresh data 2026-05-29 [pipeline run e48da56b-484b-4f78-b9c3-ea8cc7c271e5]
 
 ### CI/CD
 
+- **2026-07-05** `fee5e237` — auto-sync dev with main on every main push (dashboard snapshots + promotions)
 - **2026-07-03** `808c60c4` — auto-deploy dev branch to Cloudflare Pages staging
 - **2026-07-03** `a604f149` — bump Node to 22 (Astro 7 requires >=22.12)
 - **2026-07-02** `128851a1` — update workflow triggers from master to main
 
 ### Other
 
+- **2026-07-05** `1b083e43` — Merge pull request #130 from cdcoonce/feat/sync-dev-with-main
 - **2026-07-04** `ec1e1f1c` — site: bio copy insight -> insights
 - **2026-07-04** `d2e72733` — site: full Clearway title in hero tagline; bump tools metric to 18
 - **2026-07-04** `ca8a00af` — site: update Clearway role title and modernize Skills & Tools section
