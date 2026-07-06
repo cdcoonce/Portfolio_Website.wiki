@@ -9,21 +9,22 @@ _Last 50 commits — grouped by conventional commit type._
 - **2026-07-04** `3d98b887` — point WAGA card to live dashboard
 - **2026-07-03** `2cd261b9` — sidebar filtering + reworked contact from updated design
 - **2026-07-03** `5c451adf` — restore 12 migration-dropped projects + add WAGA and Ames
-- **2026-07-03** `11e2483a` — collector + adopt live source-of-truth KPIs
 
 ### Bug Fixes
 
 - **2026-07-06** `8798e362` — repoint afk collector at post-regrain cockpit HTML
-- **2026-07-03** `ddee9e0b` — uniform green cockpit bars, drop gold accent
 
 ### Style
 
+- **2026-07-06** `d1dec278` — apply Prettier formatting to WAGA card metrics + changelog
 - **2026-07-04** `6f786eb5` — make both WAGA card buttons the same black fill
 - **2026-07-03** `b504d7bd` — prettier + stylelint fixes for work-filter and rail CSS
 - **2026-07-03** `59244b39` — prettier-format metrics.json and cron doc
 
 ### Chores
 
+- **2026-07-06** `542f1c91` — refresh WAGA card for the mixed-fleet dashboard
+- **2026-07-06** `4df71eae` — refresh dashboard snapshot
 - **2026-07-06** `f198c710` — refresh dashboard snapshot
 - **2026-07-06** `1eb99ec4` — refresh dashboard snapshot
 - **2026-07-06** `789fdf63` — refresh dashboard snapshot
@@ -50,8 +51,6 @@ _Last 50 commits — grouped by conventional commit type._
 - **2026-07-05** `cdbac20a` — refresh dashboard snapshot
 - **2026-07-03** `44f95363` — bump checkout and setup-node actions to v5
 - **2026-07-03** `4e2511e2` — dedupe launchd plist, keep reverse-DNS one
-- **2026-07-03** `7a3e17af` — launchd agent + doc for weekly KPI refresh
-- **2026-07-03** `1187238f` — weekly launchd job for the KPI collector
 
 ### CI/CD
 
@@ -60,6 +59,7 @@ _Last 50 commits — grouped by conventional commit type._
 
 ### Other
 
+- **2026-07-06** `ab8595bb` — Merge pull request #132 from cdcoonce/feature/waga-card-refresh
 - **2026-07-05** `6a589857` — Merge pull request #131 from cdcoonce/fix/sync-dev-ff-only
 - **2026-07-05** `1b083e43` — Merge pull request #130 from cdcoonce/feat/sync-dev-with-main
 - **2026-07-04** `ec1e1f1c` — site: bio copy insight -> insights
