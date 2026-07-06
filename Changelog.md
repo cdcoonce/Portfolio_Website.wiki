@@ -10,42 +10,40 @@ _Last 50 commits — grouped by conventional commit type._
 - **2026-07-03** `2cd261b9` — sidebar filtering + reworked contact from updated design
 - **2026-07-03** `5c451adf` — restore 12 migration-dropped projects + add WAGA and Ames
 - **2026-07-03** `11e2483a` — collector + adopt live source-of-truth KPIs
-- **2026-07-03** `e765b739` — swap afk hero for family-matched SVG cockpit
-- **2026-07-03** `056e43ff` — link featured CTA to repos; real preset chips
-- **2026-07-03** `bc9c8a03` — rotate featured spotlight through four projects
-- **2026-07-03** `8bfcac70` — wire LinkedIn links + headshots, add Chris Allard
-- **2026-07-03** `c40ffb44` — sharper Overview stats (analytics-engineer profile)
-- **2026-07-03** `71423067` — feature AFK project, fix Clearway tenure, add clickable testimonial avatars
-- **2026-07-03** `e8dcc80d` — rebuild portfolio as tabbed Astro + React site
 
 ### Bug Fixes
 
+- **2026-07-06** `8798e362` — repoint afk collector at post-regrain cockpit HTML
 - **2026-07-03** `ddee9e0b` — uniform green cockpit bars, drop gold accent
-- **2026-07-03** `b1cc2dae` — include professional experience in Ask AI system prompt
-- **2026-07-03** `02ff17bc` — correct Clearway start date to May 2025
-- **2026-07-02** `900d5304` — stop prose text from breaking the marker parser
-
-### Refactoring
-
-- **2026-07-03** `f909cbee` — data-driven cockpits from metrics.json
-
-### Tests
-
-- **2026-07-02** `4f4b12f5` — fix stale assertions after AFK Cockpit card and main rename
-
-### Documentation
-
-- **2026-07-03** `ad775c15` — rebuild wiki for the Astro architecture; remove retired vanilla source
 
 ### Style
 
 - **2026-07-04** `6f786eb5` — make both WAGA card buttons the same black fill
 - **2026-07-03** `b504d7bd` — prettier + stylelint fixes for work-filter and rail CSS
 - **2026-07-03** `59244b39` — prettier-format metrics.json and cron doc
-- **2026-07-02** `99ecdd46` — run Prettier on afk-cockpit/index.html
 
 ### Chores
 
+- **2026-07-06** `f198c710` — refresh dashboard snapshot
+- **2026-07-06** `1eb99ec4` — refresh dashboard snapshot
+- **2026-07-06** `789fdf63` — refresh dashboard snapshot
+- **2026-07-06** `57ca7f33` — refresh dashboard snapshot
+- **2026-07-06** `307b792c` — refresh dashboard snapshot
+- **2026-07-06** `4b806d4f` — refresh dashboard snapshot
+- **2026-07-06** `3a936f54` — refresh dashboard snapshot
+- **2026-07-06** `f9deb0b6` — refresh dashboard snapshot
+- **2026-07-06** `fdf60d07` — refresh dashboard snapshot
+- **2026-07-06** `5ea2a9bb` — refresh dashboard snapshot
+- **2026-07-06** `8d7da016` — refresh dashboard snapshot
+- **2026-07-06** `050779b3` — refresh dashboard snapshot
+- **2026-07-06** `9262f934` — refresh dashboard snapshot
+- **2026-07-05** `d6870e94` — refresh dashboard snapshot
+- **2026-07-05** `cbc23a6e` — refresh dashboard snapshot
+- **2026-07-05** `fefa07fa` — refresh dashboard snapshot
+- **2026-07-05** `d609568d` — refresh dashboard snapshot
+- **2026-07-05** `e2655dbc` — refresh dashboard snapshot
+- **2026-07-05** `1f9155de` — refresh dashboard snapshot
+- **2026-07-05** `e8dacf34` — refresh dashboard snapshot
 - **2026-07-05** `a17ed618` — refresh dashboard snapshot
 - **2026-07-05** `f83e427c` — prettier-ignore the generated afk-cockpit dashboard snapshot
 - **2026-07-05** `b65c6bf8` — remove stale hand-built dashboard duplicate (served copy is public/afk-cockpit/)
@@ -54,16 +52,11 @@ _Last 50 commits — grouped by conventional commit type._
 - **2026-07-03** `4e2511e2` — dedupe launchd plist, keep reverse-DNS one
 - **2026-07-03** `7a3e17af` — launchd agent + doc for weekly KPI refresh
 - **2026-07-03** `1187238f` — weekly launchd job for the KPI collector
-- **2026-07-03** `ab3b6abb` — point vault CTA at github.com/cdcoonce/second-brain
-- **2026-07-03** `593ef556` — remove retired top-level pages (index.html, projects.html, 404.html)
 
 ### CI/CD
 
 - **2026-07-05** `43f7d555` — make dev sync fast-forward-only, skip cleanly when dev is ahead
 - **2026-07-05** `fee5e237` — auto-sync dev with main on every main push (dashboard snapshots + promotions)
-- **2026-07-03** `808c60c4` — auto-deploy dev branch to Cloudflare Pages staging
-- **2026-07-03** `a604f149` — bump Node to 22 (Astro 7 requires >=22.12)
-- **2026-07-02** `128851a1` — update workflow triggers from master to main
 
 ### Other
 
@@ -77,6 +70,4 @@ _Last 50 commits — grouped by conventional commit type._
 - **2026-07-04** `9e5a0589` — Update resume: Clearway title now Analyst / Solutions Architect (drop intern)
 - **2026-07-03** `4e803a6e` — Merge pull request #125 from cdcoonce/dev
 - **2026-07-03** `408bc15c` — Merge pull request #124 from cdcoonce/dev
-- **2026-07-02** `b92dcf78` — Merge pull request #122 from cdcoonce/feature/afk-cockpit-dashboard
-- **2026-07-02** `36b3a7f7` — Merge remote-tracking branch 'origin/main' into feature/afk-cockpit-dashboard
 <!-- generated:end -->
