@@ -17,7 +17,6 @@ _Last 50 commits — grouped by conventional commit type._
 - **2026-07-03** `c40ffb44` — sharper Overview stats (analytics-engineer profile)
 - **2026-07-03** `71423067` — feature AFK project, fix Clearway tenure, add clickable testimonial avatars
 - **2026-07-03** `e8dcc80d` — rebuild portfolio as tabbed Astro + React site
-- **2026-07-02** `aadee763` — add AFK Cockpit dashboard project
 
 ### Bug Fixes
 
@@ -47,6 +46,7 @@ _Last 50 commits — grouped by conventional commit type._
 
 ### Chores
 
+- **2026-07-05** `a17ed618` — refresh dashboard snapshot
 - **2026-07-05** `f83e427c` — prettier-ignore the generated afk-cockpit dashboard snapshot
 - **2026-07-05** `b65c6bf8` — remove stale hand-built dashboard duplicate (served copy is public/afk-cockpit/)
 - **2026-07-05** `cdbac20a` — refresh dashboard snapshot
@@ -56,11 +56,10 @@ _Last 50 commits — grouped by conventional commit type._
 - **2026-07-03** `1187238f` — weekly launchd job for the KPI collector
 - **2026-07-03** `ab3b6abb` — point vault CTA at github.com/cdcoonce/second-brain
 - **2026-07-03** `593ef556` — remove retired top-level pages (index.html, projects.html, 404.html)
-- **2026-06-04** `4ee96fe3` — refresh data 2026-06-04 [pipeline run e0d0d1b3-35fb-464b-aa90-90bc7d6c3d52]
-- **2026-06-03** `4c85c54d` — refresh data 2026-06-03 [pipeline run f10a65f4-d417-498f-bd52-eba2f74f566f]
 
 ### CI/CD
 
+- **2026-07-05** `43f7d555` — make dev sync fast-forward-only, skip cleanly when dev is ahead
 - **2026-07-05** `fee5e237` — auto-sync dev with main on every main push (dashboard snapshots + promotions)
 - **2026-07-03** `808c60c4` — auto-deploy dev branch to Cloudflare Pages staging
 - **2026-07-03** `a604f149` — bump Node to 22 (Astro 7 requires >=22.12)
@@ -68,6 +67,7 @@ _Last 50 commits — grouped by conventional commit type._
 
 ### Other
 
+- **2026-07-05** `6a589857` — Merge pull request #131 from cdcoonce/fix/sync-dev-ff-only
 - **2026-07-05** `1b083e43` — Merge pull request #130 from cdcoonce/feat/sync-dev-with-main
 - **2026-07-04** `ec1e1f1c` — site: bio copy insight -> insights
 - **2026-07-04** `d2e72733` — site: full Clearway title in hero tagline; bump tools metric to 18
