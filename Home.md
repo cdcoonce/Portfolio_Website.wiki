@@ -1,7 +1,7 @@
 # Home
 
 <!-- generated:start -->
-## portfoliowebsite v2.1.2
+## portfoliowebsite v2.2.0
 
 Charles Coonce's personal portfolio site — an **Astro** (static output) app with **React islands**, deployed to GitHub Pages (production) and Cloudflare Pages (staging). Live at [charleslikesdata.com](https://charleslikesdata.com).
 

@@ -3,6 +3,10 @@
 <!-- generated:start -->
 _Last 50 commits — grouped by conventional commit type._
 
+### Features
+
+- **2026-07-18** `21608ec0` — lead homepage with evidence, single title, mobile fixes (#136)
+
 ### Tests
 
 - **2026-07-18** `c028cf89` — make changelog feat/fix tests deterministic (#135)
@@ -10,6 +14,13 @@ _Last 50 commits — grouped by conventional commit type._
 
 ### Chores
 
+- **2026-07-18** `588a8640` — refresh dashboard snapshot
+- **2026-07-18** `b8e2f261` — refresh dashboard snapshot
+- **2026-07-18** `d19f73d5` — refresh dashboard snapshot
+- **2026-07-18** `8cd8369c` — refresh dashboard snapshot
+- **2026-07-18** `17894a32` — refresh dashboard snapshot
+- **2026-07-18** `8a141cba` — refresh dashboard snapshot
+- **2026-07-18** `1c2a17eb` — refresh dashboard snapshot
 - **2026-07-18** `746887a3` — refresh dashboard snapshot
 - **2026-07-18** `286dd059` — refresh dashboard snapshot
 - **2026-07-18** `25f26cd7` — refresh dashboard snapshot
@@ -48,14 +59,6 @@ _Last 50 commits — grouped by conventional commit type._
 - **2026-07-17** `a7276a18` — refresh dashboard snapshot
 - **2026-07-17** `b6d511b7` — refresh dashboard snapshot
 - **2026-07-17** `7e4c904b` — refresh dashboard snapshot
-- **2026-07-17** `ad67e95a` — refresh dashboard snapshot
-- **2026-07-17** `757503bb` — refresh dashboard snapshot
-- **2026-07-17** `020b8beb` — refresh dashboard snapshot
-- **2026-07-17** `67b2beff` — refresh dashboard snapshot
-- **2026-07-17** `1d1173f9` — refresh dashboard snapshot
-- **2026-07-17** `7019b9da` — refresh dashboard snapshot
-- **2026-07-17** `668041fd` — refresh dashboard snapshot
-- **2026-07-17** `f3b57df2` — refresh dashboard snapshot
 
 ### Other
 

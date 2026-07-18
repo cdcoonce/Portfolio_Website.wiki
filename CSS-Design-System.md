@@ -120,7 +120,6 @@ The token layer (`src/styles/tokens.css`) is a small design system ported from a
 | Condition | Value | Description |
 |---|---|---|
 | `min-width` | `700px` | Tablet — centered tab bar, aligned profile |
-| `min-width` | `620px` | Large mobile / small tablet — wider grids |
 | `min-width` | `800px` | Desktop — multi-column featured/experience layouts |
 | `max-width` | `720px` | Down from this width |
 | `min-width` | `640px` | Large mobile / small tablet — wider grids |
