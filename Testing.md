@@ -28,15 +28,9 @@ Wiki-generator tests (`tests/test_wiki_phase*.py`) run in CI. The Playwright E2E
 |---|---|
 | `test_accessibility.py` | `tests` |
 | `test_build_knowledge_base.py` | `tests` |
-| `test_carousel.py` | `tests` |
-| `test_chat.py` | `tests` |
-| `test_gallery.py` | `tests` |
-| `test_hero.py` | `tests` |
 | `test_links.py` | `tests` |
-| `test_nav.py` | `tests` |
 | `test_responsive.py` | `tests` |
 | `test_seo.py` | `tests` |
-| `test_validation.py` | `tests` |
 | `test_wiki_phase1.py` | `tests` |
 | `test_wiki_phase2.py` | `tests` |
 | `test_wiki_phase3.py` | `tests` |

@@ -5,6 +5,8 @@ _Last 50 commits — grouped by conventional commit type._
 
 ### Chores
 
+- **2026-07-18** `25f26cd7` — refresh dashboard snapshot
+- **2026-07-18** `5d8309cf` — refresh dashboard snapshot
 - **2026-07-18** `9bf83f0a` — refresh dashboard snapshot
 - **2026-07-18** `8200679e` — refresh dashboard snapshot
 - **2026-07-18** `4557df05` — refresh dashboard snapshot
@@ -51,11 +53,9 @@ _Last 50 commits — grouped by conventional commit type._
 - **2026-07-17** `0b2df299` — refresh dashboard snapshot
 - **2026-07-17** `9f6863ba` — refresh dashboard snapshot
 - **2026-07-17** `db7bc486` — refresh dashboard snapshot
-- **2026-07-17** `1a826b61` — refresh dashboard snapshot
-- **2026-07-17** `4a44c17c` — refresh dashboard snapshot
-- **2026-07-17** `c2450eb9` — refresh dashboard snapshot
 
 ### Other
 
+- **2026-07-18** `c88c8fcf` — content(housing): wire the RQ4 explorer as the project's front door
 - **2026-07-18** `e3d128fc` — content(housing): refresh project to current 9-metro RQ1-RQ4 state
 <!-- generated:end -->
