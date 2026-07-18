@@ -27,14 +27,22 @@ Wiki-generator tests (`tests/test_wiki_phase*.py`) run in CI. The Playwright E2E
 | File | Location |
 |---|---|
 | `test_accessibility.py` | `tests` |
+| `test_askai.py` | `tests` |
 | `test_build_knowledge_base.py` | `tests` |
+| `test_contact.py` | `tests` |
+| `test_experience.py` | `tests` |
 | `test_links.py` | `tests` |
+| `test_overview.py` | `tests` |
 | `test_responsive.py` | `tests` |
+| `test_semantic.py` | `tests` |
 | `test_seo.py` | `tests` |
+| `test_tabs.py` | `tests` |
+| `test_testimonials.py` | `tests` |
 | `test_wiki_phase1.py` | `tests` |
 | `test_wiki_phase2.py` | `tests` |
 | `test_wiki_phase3.py` | `tests` |
 | `test_wiki_phase4.py` | `tests` |
+| `test_work.py` | `tests` |
 | `test_lambda.py` | `lambda/tests` |
 
 ## Pytest Markers

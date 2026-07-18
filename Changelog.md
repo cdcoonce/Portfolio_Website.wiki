@@ -3,8 +3,13 @@
 <!-- generated:start -->
 _Last 50 commits — grouped by conventional commit type._
 
+### Tests
+
+- **2026-07-18** `07875309` — port Playwright suite to the Astro tabbed SPA + wire into CI (#134)
+
 ### Chores
 
+- **2026-07-18** `286dd059` — refresh dashboard snapshot
 - **2026-07-18** `25f26cd7` — refresh dashboard snapshot
 - **2026-07-18** `5d8309cf` — refresh dashboard snapshot
 - **2026-07-18** `9bf83f0a` — refresh dashboard snapshot
@@ -51,8 +56,6 @@ _Last 50 commits — grouped by conventional commit type._
 - **2026-07-17** `f3b57df2` — refresh dashboard snapshot
 - **2026-07-17** `aded4690` — refresh dashboard snapshot
 - **2026-07-17** `0b2df299` — refresh dashboard snapshot
-- **2026-07-17** `9f6863ba` — refresh dashboard snapshot
-- **2026-07-17** `db7bc486` — refresh dashboard snapshot
 
 ### Other
 
