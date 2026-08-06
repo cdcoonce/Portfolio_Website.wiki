@@ -29,6 +29,7 @@ Wiki-generator tests (`tests/test_wiki_phase*.py`) run in CI. The Playwright E2E
 | `test_accessibility.py` | `tests` |
 | `test_askai.py` | `tests` |
 | `test_build_knowledge_base.py` | `tests` |
+| `test_ci_classify.py` | `tests` |
 | `test_contact.py` | `tests` |
 | `test_experience.py` | `tests` |
 | `test_links.py` | `tests` |
@@ -53,4 +54,5 @@ Wiki-generator tests (`tests/test_wiki_phase*.py`) run in CI. The Playwright E2E
 | `a11y` | accessibility tests | `uv run pytest -m a11y` |
 | `e2e` | end-to-end browser tests | `uv run pytest -m e2e` |
 | `validation` | HTML/CSS validation tests | `uv run pytest -m validation` |
+| `ci` | CI/CD workflow logic tests (no browser required) | `uv run pytest -m ci` |
 <!-- generated:end -->
