@@ -21,7 +21,7 @@ These Markdown files are loaded into the Lambda chat agent's context window.
 | `airbnb-listing.md` | 490 | AirBnB Listing Analysis |
 | `ames-housing.md` | 609 | Ames Housing Price Prediction |
 | `baby-names.md` | 564 | Baby Names Analysis |
-| `bio.md` | 692 | Bio |
+| `bio.md` | 740 | Bio |
 | `data-archive.md` | 749 | Google Analytics Data Archive |
 | `electricity-consumption.md` | 534 | Electricity Consumption Analysis |
 | `energy-analytics-pipeline.md` | 480 | Energy Analytics Pipeline with Dagster |
@@ -44,5 +44,5 @@ These Markdown files are loaded into the Lambda chat agent's context window.
 | `wine-quality.md` | 683 | Wine Quality Analysis |
 | `world-happiness.md` | 583 | World Happiness Dashboard |
 
-**Total:** 25 files · 15,917 words
+**Total:** 25 files · 15,965 words
 <!-- generated:end -->
