@@ -17,7 +17,7 @@ Charles Coonce's personal portfolio site — an **Astro** (static output) app wi
 | Prettier | `3.6.2` |
 | Python | `>=3.11` (wiki tooling) |
 | uv (Python package manager) | see `pyproject.toml` |
-| Python dev deps | `anthropic`, `pytest`, `pytest-playwright`, `axe-playwright-python`, `requests`, `beautifulsoup4`, `pyyaml` |
+| Python dev deps | `anthropic`, `pytest`, `pytest-playwright`, `playwright`, `axe-playwright-python`, `requests`, `beautifulsoup4`, `pyyaml` |
 
 ### Dev & Test Commands
 

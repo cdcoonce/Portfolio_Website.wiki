@@ -5,6 +5,7 @@ _Last 50 commits — grouped by conventional commit type._
 
 ### Chores
 
+- **2026-11-14** `762b4633` — bump Playwright to 1.65.2 and run E2E on ubuntu-latest again (#142)
 - **2026-11-14** `1dc269ce` — refresh dashboard snapshot
 - **2026-11-14** `6e7fbeac` — refresh dashboard snapshot
 - **2026-11-14** `59d27396` — refresh dashboard snapshot
@@ -53,7 +54,6 @@ _Last 50 commits — grouped by conventional commit type._
 - **2026-11-12** `9c2430a8` — refresh dashboard snapshot
 - **2026-11-12** `f6e31cf4` — refresh dashboard snapshot
 - **2026-11-12** `ec6abee1` — refresh dashboard snapshot
-- **2026-11-12** `ec75ef24` — refresh dashboard snapshot
 
 ### CI/CD
 
