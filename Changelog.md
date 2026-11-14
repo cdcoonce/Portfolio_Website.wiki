@@ -3,62 +3,59 @@
 <!-- generated:start -->
 _Last 50 commits — grouped by conventional commit type._
 
-### Documentation
-
-- **2026-09-06** `0160a123` — replace resume pdf with post-graduation version
-- **2026-09-06** `6541abef` — correct agent's education to completed bs and active ms
-
 ### Chores
 
-- **2026-09-06** `6b5a3420` — refresh dashboard snapshot
-- **2026-09-06** `6a89dcde` — refresh dashboard snapshot
-- **2026-09-06** `b9b4a6be` — refresh dashboard snapshot
-- **2026-09-06** `c754b721` — refresh dashboard snapshot
-- **2026-09-06** `03179033` — refresh dashboard snapshot
-- **2026-09-06** `be3a8c3f` — refresh dashboard snapshot
-- **2026-09-06** `439a474d` — refresh dashboard snapshot
-- **2026-09-06** `201274ac` — refresh dashboard snapshot
-- **2026-09-06** `d1605883` — refresh dashboard snapshot
-- **2026-09-06** `15ffce0d` — refresh dashboard snapshot
-- **2026-09-06** `7ce38470` — refresh dashboard snapshot
-- **2026-09-06** `e3563585` — refresh dashboard snapshot
-- **2026-09-06** `c8d3e0d0` — refresh dashboard snapshot
-- **2026-09-06** `eaeeffb7` — refresh dashboard snapshot
-- **2026-09-06** `fed69fe0` — refresh dashboard snapshot
-- **2026-09-06** `2f1a39c3` — refresh dashboard snapshot
-- **2026-09-06** `2c313592` — refresh dashboard snapshot
-- **2026-09-06** `53ed9067` — refresh dashboard snapshot
-- **2026-09-06** `2dfdf31f` — refresh dashboard snapshot
-- **2026-09-06** `64d5c8ee` — refresh dashboard snapshot
-- **2026-09-06** `5f40ed30` — refresh dashboard snapshot
-- **2026-09-06** `00f5ad84` — refresh dashboard snapshot
-- **2026-09-06** `80a9e31c` — refresh dashboard snapshot
-- **2026-09-06** `972da3c4` — refresh dashboard snapshot
-- **2026-09-06** `7ef12ad1` — refresh dashboard snapshot
-- **2026-09-06** `d79269e0` — refresh dashboard snapshot
-- **2026-09-06** `d0019044` — refresh dashboard snapshot
-- **2026-09-06** `6be93596` — refresh dashboard snapshot
-- **2026-09-05** `1a59fda0` — refresh dashboard snapshot
-- **2026-09-05** `f095c4e8` — refresh dashboard snapshot
-- **2026-09-05** `10b5ff36` — refresh dashboard snapshot
-- **2026-09-05** `c29406b2` — refresh dashboard snapshot
-- **2026-09-05** `0b3016a2` — refresh dashboard snapshot
-- **2026-09-05** `ad9d4b56` — refresh dashboard snapshot
-- **2026-09-05** `27aa1303` — refresh dashboard snapshot
-- **2026-09-05** `12ee52ef` — refresh dashboard snapshot
-- **2026-09-05** `6ab4f088` — refresh dashboard snapshot
-- **2026-09-05** `859114e8` — refresh dashboard snapshot
-- **2026-09-05** `b0d40761` — refresh dashboard snapshot
-- **2026-09-05** `a25e8b3d` — refresh dashboard snapshot
-- **2026-09-05** `69c052ce` — refresh dashboard snapshot
-- **2026-09-05** `64acf6ba` — refresh dashboard snapshot
-- **2026-09-05** `221e1806` — refresh dashboard snapshot
-- **2026-09-05** `8f3020ea` — refresh dashboard snapshot
-- **2026-09-05** `90fdee45` — refresh dashboard snapshot
-- **2026-09-05** `388ed79d` — refresh dashboard snapshot
-- **2026-09-05** `2cdc9fc6` — refresh dashboard snapshot
+- **2026-11-14** `1dc269ce` — refresh dashboard snapshot
+- **2026-11-14** `6e7fbeac` — refresh dashboard snapshot
+- **2026-11-14** `59d27396` — refresh dashboard snapshot
+- **2026-11-14** `3cc26eda` — refresh dashboard snapshot
+- **2026-11-14** `d6e42d84` — refresh dashboard snapshot
+- **2026-11-14** `1ce53fd0` — refresh dashboard snapshot
+- **2026-11-14** `ed14014e` — refresh dashboard snapshot
+- **2026-11-14** `f25fd95f` — refresh dashboard snapshot
+- **2026-11-14** `597281f5` — refresh dashboard snapshot
+- **2026-11-14** `eb702fdd` — refresh dashboard snapshot
+- **2026-11-14** `f50f1775` — refresh dashboard snapshot
+- **2026-11-14** `85f1d851` — refresh dashboard snapshot
+- **2026-11-13** `f36dda3b` — refresh dashboard snapshot
+- **2026-11-13** `431129b9` — refresh dashboard snapshot
+- **2026-11-13** `4037ba69` — refresh dashboard snapshot
+- **2026-11-13** `f62e5b07` — refresh dashboard snapshot
+- **2026-11-13** `4375a274` — refresh dashboard snapshot
+- **2026-11-13** `89d45f9c` — refresh dashboard snapshot
+- **2026-11-13** `a79faec8` — refresh dashboard snapshot
+- **2026-11-13** `611b1a8b` — refresh dashboard snapshot
+- **2026-11-13** `48821724` — refresh dashboard snapshot
+- **2026-11-13** `e3fc49bd` — refresh dashboard snapshot
+- **2026-11-13** `a4996799` — refresh dashboard snapshot
+- **2026-11-13** `47e6c7a5` — refresh dashboard snapshot
+- **2026-11-13** `e38277b2` — refresh dashboard snapshot
+- **2026-11-13** `373d1038` — refresh dashboard snapshot
+- **2026-11-13** `79a8f638` — refresh dashboard snapshot
+- **2026-11-13** `0c27ff2b` — refresh dashboard snapshot
+- **2026-11-13** `20804012` — refresh dashboard snapshot
+- **2026-11-13** `66137aed` — refresh dashboard snapshot
+- **2026-11-13** `90713b95` — refresh dashboard snapshot
+- **2026-11-13** `d99b8cb2` — refresh dashboard snapshot
+- **2026-11-13** `1bbeeea2` — refresh dashboard snapshot
+- **2026-11-13** `c01711f8` — refresh dashboard snapshot
+- **2026-11-13** `34d9d246` — refresh dashboard snapshot
+- **2026-11-13** `93cc873e` — refresh dashboard snapshot
+- **2026-11-13** `f7e8a516` — refresh dashboard snapshot
+- **2026-11-13** `d9dd9350` — refresh dashboard snapshot
+- **2026-11-13** `79423f2e` — refresh dashboard snapshot
+- **2026-11-13** `3e6c8c7a` — refresh dashboard snapshot
+- **2026-11-13** `9efa33c3` — refresh dashboard snapshot
+- **2026-11-12** `8c567da1` — refresh dashboard snapshot
+- **2026-11-12** `0982d0bb` — refresh dashboard snapshot
+- **2026-11-12** `bff7e973` — refresh dashboard snapshot
+- **2026-11-12** `012d7be8` — refresh dashboard snapshot
+- **2026-11-12** `9c2430a8` — refresh dashboard snapshot
+- **2026-11-12** `f6e31cf4` — refresh dashboard snapshot
+- **2026-11-12** `ec6abee1` — refresh dashboard snapshot
+- **2026-11-12** `ec75ef24` — refresh dashboard snapshot
 
-### Other
+### CI/CD
 
-- **2026-09-06** `d2ac4071` — Merge pull request #140 from cdcoonce/docs/update-education-to-ms
+- **2026-11-14** `e24dcae9` — retry the Pages deployment once before failing the job (#141)
 <!-- generated:end -->
