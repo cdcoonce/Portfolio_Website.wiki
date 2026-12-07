@@ -48,6 +48,7 @@ This is an **Astro** site (static output) with **React islands**. It needs **Nod
 | `make test-visual` | `uv run pytest -m slow` |
 | `make lint` | `npm run lint` |
 | `make check` | Runs: lint test |
+| `make eval` | `uv run python -m evals` |
 
 ## npm Scripts
 

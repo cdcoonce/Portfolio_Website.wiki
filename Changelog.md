@@ -3,59 +3,65 @@
 <!-- generated:start -->
 _Last 50 commits — grouped by conventional commit type._
 
+### Features
+
+- **2026-12-06** `723a9764` — add answer-quality evals for chat agent
+
+### Documentation
+
+- **2026-12-06** `9185471d` — restore spec body in archived eval plan
+
 ### Chores
 
-- **2026-11-14** `762b4633` — bump Playwright to 1.65.2 and run E2E on ubuntu-latest again (#142)
-- **2026-11-14** `1dc269ce` — refresh dashboard snapshot
-- **2026-11-14** `6e7fbeac` — refresh dashboard snapshot
-- **2026-11-14** `59d27396` — refresh dashboard snapshot
-- **2026-11-14** `3cc26eda` — refresh dashboard snapshot
-- **2026-11-14** `d6e42d84` — refresh dashboard snapshot
-- **2026-11-14** `1ce53fd0` — refresh dashboard snapshot
-- **2026-11-14** `ed14014e` — refresh dashboard snapshot
-- **2026-11-14** `f25fd95f` — refresh dashboard snapshot
-- **2026-11-14** `597281f5` — refresh dashboard snapshot
-- **2026-11-14** `eb702fdd` — refresh dashboard snapshot
-- **2026-11-14** `f50f1775` — refresh dashboard snapshot
-- **2026-11-14** `85f1d851` — refresh dashboard snapshot
-- **2026-11-13** `f36dda3b` — refresh dashboard snapshot
-- **2026-11-13** `431129b9` — refresh dashboard snapshot
-- **2026-11-13** `4037ba69` — refresh dashboard snapshot
-- **2026-11-13** `f62e5b07` — refresh dashboard snapshot
-- **2026-11-13** `4375a274` — refresh dashboard snapshot
-- **2026-11-13** `89d45f9c` — refresh dashboard snapshot
-- **2026-11-13** `a79faec8` — refresh dashboard snapshot
-- **2026-11-13** `611b1a8b` — refresh dashboard snapshot
-- **2026-11-13** `48821724` — refresh dashboard snapshot
-- **2026-11-13** `e3fc49bd` — refresh dashboard snapshot
-- **2026-11-13** `a4996799` — refresh dashboard snapshot
-- **2026-11-13** `47e6c7a5` — refresh dashboard snapshot
-- **2026-11-13** `e38277b2` — refresh dashboard snapshot
-- **2026-11-13** `373d1038` — refresh dashboard snapshot
-- **2026-11-13** `79a8f638` — refresh dashboard snapshot
-- **2026-11-13** `0c27ff2b` — refresh dashboard snapshot
-- **2026-11-13** `20804012` — refresh dashboard snapshot
-- **2026-11-13** `66137aed` — refresh dashboard snapshot
-- **2026-11-13** `90713b95` — refresh dashboard snapshot
-- **2026-11-13** `d99b8cb2` — refresh dashboard snapshot
-- **2026-11-13** `1bbeeea2` — refresh dashboard snapshot
-- **2026-11-13** `c01711f8` — refresh dashboard snapshot
-- **2026-11-13** `34d9d246` — refresh dashboard snapshot
-- **2026-11-13** `93cc873e` — refresh dashboard snapshot
-- **2026-11-13** `f7e8a516` — refresh dashboard snapshot
-- **2026-11-13** `d9dd9350` — refresh dashboard snapshot
-- **2026-11-13** `79423f2e` — refresh dashboard snapshot
-- **2026-11-13** `3e6c8c7a` — refresh dashboard snapshot
-- **2026-11-13** `9efa33c3` — refresh dashboard snapshot
-- **2026-11-12** `8c567da1` — refresh dashboard snapshot
-- **2026-11-12** `0982d0bb` — refresh dashboard snapshot
-- **2026-11-12** `bff7e973` — refresh dashboard snapshot
-- **2026-11-12** `012d7be8` — refresh dashboard snapshot
-- **2026-11-12** `9c2430a8` — refresh dashboard snapshot
-- **2026-11-12** `f6e31cf4` — refresh dashboard snapshot
-- **2026-11-12** `ec6abee1` — refresh dashboard snapshot
+- **2026-12-06** `da47398a` — refresh dashboard snapshot
+- **2026-12-06** `c8ad7b59` — refresh dashboard snapshot
+- **2026-12-06** `7294ef40` — refresh dashboard snapshot
+- **2026-12-06** `ee6296c0` — refresh dashboard snapshot
+- **2026-12-06** `f8a78584` — refresh dashboard snapshot
+- **2026-12-06** `4554eae7` — refresh dashboard snapshot
+- **2026-12-06** `d1798554` — refresh dashboard snapshot
+- **2026-12-06** `a6281aa1` — refresh dashboard snapshot
+- **2026-12-06** `4ce60d29` — refresh dashboard snapshot
+- **2026-12-06** `3155f2ea` — refresh dashboard snapshot
+- **2026-12-06** `c0d50673` — refresh dashboard snapshot
+- **2026-12-06** `b1acf802` — refresh dashboard snapshot
+- **2026-12-06** `5aec158f` — refresh dashboard snapshot
+- **2026-12-06** `c89eeb23` — refresh dashboard snapshot
+- **2026-12-06** `15f28084` — refresh dashboard snapshot
+- **2026-12-06** `66592ab0` — refresh dashboard snapshot
+- **2026-12-06** `ab5eee93` — refresh dashboard snapshot
+- **2026-12-06** `27ec75d6` — refresh dashboard snapshot
+- **2026-12-06** `9b72250d` — refresh dashboard snapshot
+- **2026-12-06** `95a12241` — refresh dashboard snapshot
+- **2026-12-06** `b7ce65a1` — refresh dashboard snapshot
+- **2026-12-06** `53f40bee` — refresh dashboard snapshot
+- **2026-12-06** `f376901b` — refresh dashboard snapshot
+- **2026-12-06** `b8e7400a` — refresh dashboard snapshot
+- **2026-12-06** `4d10b77f` — refresh dashboard snapshot
+- **2026-12-06** `45ad9806` — refresh dashboard snapshot
+- **2026-12-06** `796ec28c` — refresh dashboard snapshot
+- **2026-12-06** `61e8513e` — refresh dashboard snapshot
+- **2026-12-06** `c937ff24` — refresh dashboard snapshot
+- **2026-12-06** `52eab055` — refresh dashboard snapshot
+- **2026-12-06** `1bea750f` — refresh dashboard snapshot
+- **2026-12-06** `de56740d` — refresh dashboard snapshot
+- **2026-12-06** `2a3f6ac7` — refresh dashboard snapshot
+- **2026-12-05** `d71773ab` — refresh dashboard snapshot
+- **2026-12-05** `6a0be713` — refresh dashboard snapshot
+- **2026-12-05** `589f87c1` — refresh dashboard snapshot
+- **2026-12-05** `42e4e10f` — refresh dashboard snapshot
+- **2026-12-05** `1ac129f6` — refresh dashboard snapshot
+- **2026-12-05** `31c4cb02` — refresh dashboard snapshot
+- **2026-12-05** `6188793e` — refresh dashboard snapshot
+- **2026-12-05** `8ab26505` — refresh dashboard snapshot
+- **2026-12-05** `f825b2e2` — refresh dashboard snapshot
+- **2026-12-05** `8ba5bcca` — refresh dashboard snapshot
+- **2026-12-05** `0112a93f` — refresh dashboard snapshot
+- **2026-12-05** `c2144ee9` — refresh dashboard snapshot
 
-### CI/CD
+### Other
 
-- **2026-11-14** `e24dcae9` — retry the Pages deployment once before failing the job (#141)
+- **2026-12-06** `319d5184` — Merge pull request #143 from cdcoonce/feat/chat-evals
+- **2026-12-06** `91188790` — Merge commit 'da47398a60c51c14cb01bc642e13b85ef45e5005' into HEAD
+- **2026-12-06** `0ddcb4c8` — Merge commit 'c8ad7b59a14a61a44d8f21d1a9fee094fe6af6f5' into HEAD
 <!-- generated:end -->
