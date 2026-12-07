@@ -5,6 +5,8 @@ _Last 50 commits — grouped by conventional commit type._
 
 ### Features
 
+- **2026-12-06** `45af942c` — tell visitors that questions are logged
+- **2026-12-06** `6473d5e0` — cache the system prompt in production
 - **2026-12-06** `c86e25e6` — log one structured line per chat request
 - **2026-12-06** `aeeb1597` — cache the system prompt in eval runs
 - **2026-12-06** `a59d895e` — give the chat evals resolution
@@ -12,6 +14,8 @@ _Last 50 commits — grouped by conventional commit type._
 
 ### Bug Fixes
 
+- **2026-12-06** `94e612c7` — stop the chat card's grid column outgrowing the card
+- **2026-12-06** `275445bd` — let the chat input shrink at phone widths
 - **2026-12-06** `36470507` — tighten agent prompt and add technology index
 
 ### Tests
@@ -24,6 +28,7 @@ _Last 50 commits — grouped by conventional commit type._
 
 ### Chores
 
+- **2026-12-06** `cbcb6d22` — refresh dashboard snapshot
 - **2026-12-06** `da47398a` — refresh dashboard snapshot
 - **2026-12-06** `c8ad7b59` — refresh dashboard snapshot
 - **2026-12-06** `7294ef40` — refresh dashboard snapshot
@@ -52,16 +57,11 @@ _Last 50 commits — grouped by conventional commit type._
 - **2026-12-06** `45ad9806` — refresh dashboard snapshot
 - **2026-12-06** `796ec28c` — refresh dashboard snapshot
 - **2026-12-06** `61e8513e` — refresh dashboard snapshot
-- **2026-12-06** `c937ff24` — refresh dashboard snapshot
-- **2026-12-06** `52eab055` — refresh dashboard snapshot
-- **2026-12-06** `1bea750f` — refresh dashboard snapshot
-- **2026-12-06** `de56740d` — refresh dashboard snapshot
-- **2026-12-06** `2a3f6ac7` — refresh dashboard snapshot
-- **2026-12-05** `d71773ab` — refresh dashboard snapshot
-- **2026-12-05** `6a0be713` — refresh dashboard snapshot
 
 ### Other
 
+- **2026-12-06** `817c1a30` — Merge pull request #147 from cdcoonce/feat/chat-cache-and-notice
+- **2026-12-06** `ac4b677f` — Merge commit 'cbcb6d2243e286ab6349f217c7cc1cfbc2c0f79c' into HEAD
 - **2026-12-06** `df77223b` — Merge pull request #146 from cdcoonce/feat/chat-logging
 - **2026-12-06** `42f295bc` — Merge pull request #145 from cdcoonce/fix/chat-prompt-eval-findings
 - **2026-12-06** `18d34f78` — Merge commit '78cbc0befb8afc68b944a0f2c7e3e5f46d31fa2b' into HEAD

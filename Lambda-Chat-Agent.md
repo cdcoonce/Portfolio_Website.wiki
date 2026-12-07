@@ -38,6 +38,8 @@ classDiagram
         -_system_prompt
         -_model
         -_max_tokens
+        -_cache_system_prompt
+        +_system_argument()
         +respond()
         +reply()
     }
