@@ -5,6 +5,7 @@ _Last 50 commits — grouped by conventional commit type._
 
 ### Features
 
+- **2026-12-06** `c86e25e6` — log one structured line per chat request
 - **2026-12-06** `aeeb1597` — cache the system prompt in eval runs
 - **2026-12-06** `a59d895e` — give the chat evals resolution
 - **2026-12-06** `723a9764` — add answer-quality evals for chat agent
@@ -58,11 +59,10 @@ _Last 50 commits — grouped by conventional commit type._
 - **2026-12-06** `2a3f6ac7` — refresh dashboard snapshot
 - **2026-12-05** `d71773ab` — refresh dashboard snapshot
 - **2026-12-05** `6a0be713` — refresh dashboard snapshot
-- **2026-12-05** `589f87c1` — refresh dashboard snapshot
-- **2026-12-05** `42e4e10f` — refresh dashboard snapshot
 
 ### Other
 
+- **2026-12-06** `df77223b` — Merge pull request #146 from cdcoonce/feat/chat-logging
 - **2026-12-06** `42f295bc` — Merge pull request #145 from cdcoonce/fix/chat-prompt-eval-findings
 - **2026-12-06** `18d34f78` — Merge commit '78cbc0befb8afc68b944a0f2c7e3e5f46d31fa2b' into HEAD
 - **2026-12-06** `78cbc0be` — Merge pull request #144 from cdcoonce/feat/chat-evals-hardening

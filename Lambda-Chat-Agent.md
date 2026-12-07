@@ -38,6 +38,7 @@ classDiagram
         -_system_prompt
         -_model
         -_max_tokens
+        +respond()
         +reply()
     }
     ChatAgent ..> ChatRequest : uses
