@@ -29,10 +29,11 @@ _Last 50 commits — grouped by conventional commit type._
 - **2026-12-07** `3c12bfe0` — describe list detection, link choice and cap limits
 - **2026-12-07** `8794e8bc` — record the answer-length fix and its measurements
 - **2026-12-06** `3dd38edd` — record the project-query tool measurement
-- **2026-12-06** `8fc52e08` — record the project index measurement
 
 ### Chores
 
+- **2026-12-07** `d63b2bc1` — pin httpx to the tested version
+- **2026-12-07** `1bdcb285` — refresh dashboard snapshot
 - **2026-12-07** `6b09895d` — refresh dashboard snapshot
 - **2026-12-07** `c45d4147` — refresh dashboard snapshot
 - **2026-12-07** `234a64ad` — refresh dashboard snapshot
@@ -62,12 +63,11 @@ _Last 50 commits — grouped by conventional commit type._
 
 ### Other
 
+- **2026-12-07** `0a579b28` — Merge pull request #156 from cdcoonce/chore/pin-lambda-httpx
 - **2026-12-07** `eeaebfa5` — Merge pull request #155 from cdcoonce/feat/chat-length-cap
 - **2026-12-07** `7789ed4a` — Merge commit '6b09895d7967dc2a82857981476e289c5f2245eb' into HEAD
 - **2026-12-07** `3a01f633` — Merge pull request #154 from cdcoonce/feat/chat-detail-length
 - **2026-12-07** `840fac19` — Merge commit '0a602722ebe85d80c47c7a8efeaeb3e10e29d57b' into HEAD
 - **2026-12-06** `21d1388f` — Merge pull request #153 from cdcoonce/feat/chat-project-query-tool
 - **2026-12-06** `9fd7c49e` — Merge commit '569b268b220a3405f67b8acde81a80e5fef1a1d9' into HEAD
-- **2026-12-06** `7495fe0a` — Merge pull request #152 from cdcoonce/feat/chat-project-index
-- **2026-12-06** `bc52746d` — Merge commit '9df1f031f0110933861426c360901c7f5cd15ba1' into HEAD
 <!-- generated:end -->

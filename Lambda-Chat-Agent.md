@@ -60,6 +60,7 @@ classDiagram
 | Package | Source |
 |---|---|
 | `anthropic` | `lambda/requirements.txt` |
+| `httpx` | `lambda/requirements.txt` |
 
 ## Configuration
 
