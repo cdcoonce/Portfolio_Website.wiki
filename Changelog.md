@@ -5,8 +5,13 @@ _Last 50 commits — grouped by conventional commit type._
 
 ### Features
 
+- **2026-12-06** `aeeb1597` — cache the system prompt in eval runs
 - **2026-12-06** `a59d895e` — give the chat evals resolution
 - **2026-12-06** `723a9764` — add answer-quality evals for chat agent
+
+### Bug Fixes
+
+- **2026-12-06** `36470507` — tighten agent prompt and add technology index
 
 ### Tests
 
@@ -55,13 +60,11 @@ _Last 50 commits — grouped by conventional commit type._
 - **2026-12-05** `6a0be713` — refresh dashboard snapshot
 - **2026-12-05** `589f87c1` — refresh dashboard snapshot
 - **2026-12-05** `42e4e10f` — refresh dashboard snapshot
-- **2026-12-05** `1ac129f6` — refresh dashboard snapshot
-- **2026-12-05** `31c4cb02` — refresh dashboard snapshot
-- **2026-12-05** `6188793e` — refresh dashboard snapshot
-- **2026-12-05** `8ab26505` — refresh dashboard snapshot
 
 ### Other
 
+- **2026-12-06** `42f295bc` — Merge pull request #145 from cdcoonce/fix/chat-prompt-eval-findings
+- **2026-12-06** `18d34f78` — Merge commit '78cbc0befb8afc68b944a0f2c7e3e5f46d31fa2b' into HEAD
 - **2026-12-06** `78cbc0be` — Merge pull request #144 from cdcoonce/feat/chat-evals-hardening
 - **2026-12-06** `c4c88c6d` — Merge commit '319d51847c8b8a336d1de3cb6d14fc79ccb9532d' into HEAD
 - **2026-12-06** `319d5184` — Merge pull request #143 from cdcoonce/feat/chat-evals

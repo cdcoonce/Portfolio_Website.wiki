@@ -54,7 +54,7 @@ classDiagram
 | Constant | Value |
 |---|---|
 | `MODEL_ID` | `claude-haiku-4-5-20251001` |
-| `MAX_TOKENS` | `512` |
+| `MAX_TOKENS` | `1024` |
 | `MAX_MESSAGE_LENGTH` | `1000` |
 <!-- generated:end -->
 
