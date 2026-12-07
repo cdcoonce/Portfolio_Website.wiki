@@ -56,6 +56,7 @@ Wiki-generator tests (`tests/test_wiki_phase*.py`) run in CI. The Playwright E2E
 | `test_wiki_phase4.py` | `tests` |
 | `test_work.py` | `tests` |
 | `test_lambda.py` | `lambda/tests` |
+| `test_length_cap.py` | `lambda/tests` |
 | `test_requirements_pin.py` | `lambda/tests` |
 
 ## Pytest Markers

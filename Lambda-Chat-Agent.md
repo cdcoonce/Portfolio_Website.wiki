@@ -40,10 +40,13 @@ classDiagram
         -_max_tokens
         -_cache_system_prompt
         -_tools_enabled
+        -_length_cap_enabled
         -_projects
         -_tool_names
         -_tools
         +_system_argument()
+        +_call_model()
+        +_capped_reply()
         +respond()
         +_respond_with_tools()
         +_run_tool()
