@@ -30,6 +30,7 @@ Wiki-generator tests (`tests/test_wiki_phase*.py`) run in CI. The Playwright E2E
 | `test_askai.py` | `tests` |
 | `test_build_knowledge_base.py` | `tests` |
 | `test_ci_classify.py` | `tests` |
+| `test_ci_unit_selection.py` | `tests` |
 | `test_contact.py` | `tests` |
 | `test_evals_credentials.py` | `tests` |
 | `test_evals_dataset.py` | `tests` |
