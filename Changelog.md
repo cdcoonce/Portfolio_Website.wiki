@@ -5,7 +5,12 @@ _Last 50 commits — grouped by conventional commit type._
 
 ### Features
 
+- **2026-12-06** `a59d895e` — give the chat evals resolution
 - **2026-12-06** `723a9764` — add answer-quality evals for chat agent
+
+### Tests
+
+- **2026-12-06** `7b29a24d` — stop failing follow-ups that omit a repeated url
 
 ### Documentation
 
@@ -54,13 +59,11 @@ _Last 50 commits — grouped by conventional commit type._
 - **2026-12-05** `31c4cb02` — refresh dashboard snapshot
 - **2026-12-05** `6188793e` — refresh dashboard snapshot
 - **2026-12-05** `8ab26505` — refresh dashboard snapshot
-- **2026-12-05** `f825b2e2` — refresh dashboard snapshot
-- **2026-12-05** `8ba5bcca` — refresh dashboard snapshot
-- **2026-12-05** `0112a93f` — refresh dashboard snapshot
-- **2026-12-05** `c2144ee9` — refresh dashboard snapshot
 
 ### Other
 
+- **2026-12-06** `78cbc0be` — Merge pull request #144 from cdcoonce/feat/chat-evals-hardening
+- **2026-12-06** `c4c88c6d` — Merge commit '319d51847c8b8a336d1de3cb6d14fc79ccb9532d' into HEAD
 - **2026-12-06** `319d5184` — Merge pull request #143 from cdcoonce/feat/chat-evals
 - **2026-12-06** `91188790` — Merge commit 'da47398a60c51c14cb01bc642e13b85ef45e5005' into HEAD
 - **2026-12-06** `0ddcb4c8` — Merge commit 'c8ad7b59a14a61a44d8f21d1a9fee094fe6af6f5' into HEAD
