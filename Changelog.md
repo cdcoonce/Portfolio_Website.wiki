@@ -30,6 +30,7 @@ _Last 50 commits — grouped by conventional commit type._
 
 ### Chores
 
+- **2026-12-06** `c5f4d524` — pin the anthropic sdk to the tested version
 - **2026-12-06** `a0734c99` — refresh dashboard snapshot
 - **2026-12-06** `cbcb6d22` — refresh dashboard snapshot
 - **2026-12-06** `da47398a` — refresh dashboard snapshot
@@ -53,11 +54,10 @@ _Last 50 commits — grouped by conventional commit type._
 - **2026-12-06** `9b72250d` — refresh dashboard snapshot
 - **2026-12-06** `95a12241` — refresh dashboard snapshot
 - **2026-12-06** `b7ce65a1` — refresh dashboard snapshot
-- **2026-12-06** `53f40bee` — refresh dashboard snapshot
-- **2026-12-06** `f376901b` — refresh dashboard snapshot
 
 ### Other
 
+- **2026-12-06** `2d2ab604` — Merge pull request #149 from cdcoonce/chore/pin-lambda-sdk
 - **2026-12-06** `44b8b03b` — Merge pull request #148 from cdcoonce/feat/chat-server-hardening
 - **2026-12-06** `3ce72a21` — Merge commit 'a0734c9996d9206b304d26859c698a701d700a5e' into HEAD
 - **2026-12-06** `817c1a30` — Merge pull request #147 from cdcoonce/feat/chat-cache-and-notice
