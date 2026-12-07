@@ -39,8 +39,14 @@ classDiagram
         -_model
         -_max_tokens
         -_cache_system_prompt
+        -_tools_enabled
+        -_projects
+        -_tool_names
+        -_tools
         +_system_argument()
         +respond()
+        +_respond_with_tools()
+        +_run_tool()
         +reply()
     }
     ChatAgent ..> ChatRequest : uses
