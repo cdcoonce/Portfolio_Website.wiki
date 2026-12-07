@@ -5,6 +5,7 @@ _Last 50 commits — grouped by conventional commit type._
 
 ### Features
 
+- **2026-12-06** `d08d1483` — add a bm25 retrieval arm for a rag vs stuffing a/b
 - **2026-12-06** `929d2103` — rate limit and validate requests server-side
 - **2026-12-06** `45af942c` — tell visitors that questions are logged
 - **2026-12-06** `6473d5e0` — cache the system prompt in production
@@ -15,6 +16,7 @@ _Last 50 commits — grouped by conventional commit type._
 
 ### Bug Fixes
 
+- **2026-12-06** `91670205` — build the catalogue line without a nested f-string
 - **2026-12-06** `a0ba7dd0` — escape reply markup and handle 429 in the panel
 - **2026-12-06** `94e612c7` — stop the chat card's grid column outgrowing the card
 - **2026-12-06** `275445bd` — let the chat input shrink at phone widths
@@ -22,14 +24,18 @@ _Last 50 commits — grouped by conventional commit type._
 
 ### Tests
 
+- **2026-12-06** `cafd5f64` — add a 40-case held-out set
 - **2026-12-06** `7b29a24d` — stop failing follow-ups that omit a repeated url
 
 ### Documentation
 
+- **2026-12-06** `d6a7e1db` — record the rag vs stuffing a/b result
 - **2026-12-06** `9185471d` — restore spec body in archived eval plan
 
 ### Chores
 
+- **2026-12-06** `706782f9` — refresh dashboard snapshot
+- **2026-12-06** `6631120d` — refresh dashboard snapshot
 - **2026-12-06** `c5f4d524` — pin the anthropic sdk to the tested version
 - **2026-12-06** `a0734c99` — refresh dashboard snapshot
 - **2026-12-06** `cbcb6d22` — refresh dashboard snapshot
@@ -43,15 +49,6 @@ _Last 50 commits — grouped by conventional commit type._
 - **2026-12-06** `a6281aa1` — refresh dashboard snapshot
 - **2026-12-06** `4ce60d29` — refresh dashboard snapshot
 - **2026-12-06** `3155f2ea` — refresh dashboard snapshot
-- **2026-12-06** `c0d50673` — refresh dashboard snapshot
-- **2026-12-06** `b1acf802` — refresh dashboard snapshot
-- **2026-12-06** `5aec158f` — refresh dashboard snapshot
-- **2026-12-06** `c89eeb23` — refresh dashboard snapshot
-- **2026-12-06** `15f28084` — refresh dashboard snapshot
-- **2026-12-06** `66592ab0` — refresh dashboard snapshot
-- **2026-12-06** `ab5eee93` — refresh dashboard snapshot
-- **2026-12-06** `27ec75d6` — refresh dashboard snapshot
-- **2026-12-06** `9b72250d` — refresh dashboard snapshot
 
 ### CI/CD
 
@@ -59,6 +56,9 @@ _Last 50 commits — grouped by conventional commit type._
 
 ### Other
 
+- **2026-12-06** `9954ea6f` — Merge pull request #151 from cdcoonce/feat/chat-rag-vs-stuffing
+- **2026-12-06** `2a28cfd7` — Merge commit '706782f9ed36b614ff3e7bfecb2e575c601fd888' into HEAD
+- **2026-12-06** `5b138962` — Merge commit '6631120d76924c86f4acece90581d9e3ce5d017d' into HEAD
 - **2026-12-06** `e457c982` — Merge pull request #150 from cdcoonce/ci/run-lambda-and-eval-tests
 - **2026-12-06** `2d2ab604` — Merge pull request #149 from cdcoonce/chore/pin-lambda-sdk
 - **2026-12-06** `44b8b03b` — Merge pull request #148 from cdcoonce/feat/chat-server-hardening
