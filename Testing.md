@@ -37,6 +37,7 @@ Wiki-generator tests (`tests/test_wiki_phase*.py`) run in CI. The Playwright E2E
 | `test_evals_golden.py` | `tests` |
 | `test_evals_graders.py` | `tests` |
 | `test_evals_heldout.py` | `tests` |
+| `test_evals_heldout2.py` | `tests` |
 | `test_evals_retrieval.py` | `tests` |
 | `test_evals_runner.py` | `tests` |
 | `test_experience.py` | `tests` |

@@ -5,6 +5,7 @@ _Last 50 commits — grouped by conventional commit type._
 
 ### Features
 
+- **2026-12-06** `792cde77` — add a project index for date, type, featured and status
 - **2026-12-06** `d08d1483` — add a bm25 retrieval arm for a rag vs stuffing a/b
 - **2026-12-06** `929d2103` — rate limit and validate requests server-side
 - **2026-12-06** `45af942c` — tell visitors that questions are logged
@@ -24,16 +25,19 @@ _Last 50 commits — grouped by conventional commit type._
 
 ### Tests
 
+- **2026-12-06** `40b69734` — add a second 40-case held-out set
 - **2026-12-06** `cafd5f64` — add a 40-case held-out set
 - **2026-12-06** `7b29a24d` — stop failing follow-ups that omit a repeated url
 
 ### Documentation
 
+- **2026-12-06** `8fc52e08` — record the project index measurement
 - **2026-12-06** `d6a7e1db` — record the rag vs stuffing a/b result
 - **2026-12-06** `9185471d` — restore spec body in archived eval plan
 
 ### Chores
 
+- **2026-12-06** `9df1f031` — refresh dashboard snapshot
 - **2026-12-06** `706782f9` — refresh dashboard snapshot
 - **2026-12-06** `6631120d` — refresh dashboard snapshot
 - **2026-12-06** `c5f4d524` — pin the anthropic sdk to the tested version
@@ -43,12 +47,6 @@ _Last 50 commits — grouped by conventional commit type._
 - **2026-12-06** `c8ad7b59` — refresh dashboard snapshot
 - **2026-12-06** `7294ef40` — refresh dashboard snapshot
 - **2026-12-06** `ee6296c0` — refresh dashboard snapshot
-- **2026-12-06** `f8a78584` — refresh dashboard snapshot
-- **2026-12-06** `4554eae7` — refresh dashboard snapshot
-- **2026-12-06** `d1798554` — refresh dashboard snapshot
-- **2026-12-06** `a6281aa1` — refresh dashboard snapshot
-- **2026-12-06** `4ce60d29` — refresh dashboard snapshot
-- **2026-12-06** `3155f2ea` — refresh dashboard snapshot
 
 ### CI/CD
 
@@ -56,6 +54,8 @@ _Last 50 commits — grouped by conventional commit type._
 
 ### Other
 
+- **2026-12-06** `7495fe0a` — Merge pull request #152 from cdcoonce/feat/chat-project-index
+- **2026-12-06** `bc52746d` — Merge commit '9df1f031f0110933861426c360901c7f5cd15ba1' into HEAD
 - **2026-12-06** `9954ea6f` — Merge pull request #151 from cdcoonce/feat/chat-rag-vs-stuffing
 - **2026-12-06** `2a28cfd7` — Merge commit '706782f9ed36b614ff3e7bfecb2e575c601fd888' into HEAD
 - **2026-12-06** `5b138962` — Merge commit '6631120d76924c86f4acece90581d9e3ce5d017d' into HEAD
