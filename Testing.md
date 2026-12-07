@@ -10,7 +10,7 @@ The unit suite runs on **Jest** and covers the framework-free logic in `src/lib/
 | File | Type | Describe Blocks |
 |---|---|---|
 | `portfolio-carousel.test.js` | Jest | carousel index math, initials |
-| `portfolio-chat.test.js` | Jest | rate limiting, renderAssistantMarkdown, sendMessage |
+| `portfolio-chat.test.js` | Jest | rate limiting, renderAssistantMarkdown, renderAssistantMarkdown safety, +1 more |
 | `portfolio-featured.test.js` | Jest | featuredProjects, WAGA card links |
 | `work-filter.test.js` | Jest | matchesFilter, matchesQuery, filterProjects, +1 more |
 

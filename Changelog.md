@@ -5,6 +5,7 @@ _Last 50 commits — grouped by conventional commit type._
 
 ### Features
 
+- **2026-12-06** `929d2103` — rate limit and validate requests server-side
 - **2026-12-06** `45af942c` — tell visitors that questions are logged
 - **2026-12-06** `6473d5e0` — cache the system prompt in production
 - **2026-12-06** `c86e25e6` — log one structured line per chat request
@@ -14,6 +15,7 @@ _Last 50 commits — grouped by conventional commit type._
 
 ### Bug Fixes
 
+- **2026-12-06** `a0ba7dd0` — escape reply markup and handle 429 in the panel
 - **2026-12-06** `94e612c7` — stop the chat card's grid column outgrowing the card
 - **2026-12-06** `275445bd` — let the chat input shrink at phone widths
 - **2026-12-06** `36470507` — tighten agent prompt and add technology index
@@ -28,6 +30,7 @@ _Last 50 commits — grouped by conventional commit type._
 
 ### Chores
 
+- **2026-12-06** `a0734c99` — refresh dashboard snapshot
 - **2026-12-06** `cbcb6d22` — refresh dashboard snapshot
 - **2026-12-06** `da47398a` — refresh dashboard snapshot
 - **2026-12-06** `c8ad7b59` — refresh dashboard snapshot
@@ -52,14 +55,11 @@ _Last 50 commits — grouped by conventional commit type._
 - **2026-12-06** `b7ce65a1` — refresh dashboard snapshot
 - **2026-12-06** `53f40bee` — refresh dashboard snapshot
 - **2026-12-06** `f376901b` — refresh dashboard snapshot
-- **2026-12-06** `b8e7400a` — refresh dashboard snapshot
-- **2026-12-06** `4d10b77f` — refresh dashboard snapshot
-- **2026-12-06** `45ad9806` — refresh dashboard snapshot
-- **2026-12-06** `796ec28c` — refresh dashboard snapshot
-- **2026-12-06** `61e8513e` — refresh dashboard snapshot
 
 ### Other
 
+- **2026-12-06** `44b8b03b` — Merge pull request #148 from cdcoonce/feat/chat-server-hardening
+- **2026-12-06** `3ce72a21` — Merge commit 'a0734c9996d9206b304d26859c698a701d700a5e' into HEAD
 - **2026-12-06** `817c1a30` — Merge pull request #147 from cdcoonce/feat/chat-cache-and-notice
 - **2026-12-06** `ac4b677f` — Merge commit 'cbcb6d2243e286ab6349f217c7cc1cfbc2c0f79c' into HEAD
 - **2026-12-06** `df77223b` — Merge pull request #146 from cdcoonce/feat/chat-logging

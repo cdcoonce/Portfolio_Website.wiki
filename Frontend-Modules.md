@@ -65,7 +65,7 @@ Framework-free JavaScript under `src/lib/` and `src/data/`. The `lib` modules ar
 | Module | Exports | Description |
 |---|---|---|
 | `src/lib/carousel.js` | `nextIndex`, `prevIndex`, `initials` | Pure index math for wrap-around carousels (unit-tested) |
-| `src/lib/chat.js` | `RATE_LIMIT_CONFIG`, `LAMBDA_URL`, `isRateLimited`, `recordRequest`, `getRemainingRequests`, `renderAssistantMarkdown`, `sendMessage` | Ask-AI Lambda client — rate limiting, markdown rendering, `sendMessage` |
+| `src/lib/chat.js` | `RATE_LIMIT_CONFIG`, `LAMBDA_URL`, `isRateLimited`, `recordRequest`, `getRemainingRequests`, `renderAssistantMarkdown`, `RateLimitError`, `sendMessage` | Ask-AI Lambda client — rate limiting, markdown rendering, `sendMessage` |
 | `src/lib/featured.js` | `featuredProjects` | `featured` module |
 | `src/lib/work-filter.js` | `WORK_FILTERS`, `matchesFilter`, `matchesQuery`, `filterProjects`, `countFor` | `work-filter` module |
 | `src/data/portfolio.js` | `projects`, `skills`, `contactMethods`, `experience`, `testimonials`, `presetGroups`, `navItems` | Site data — projects, skills, metrics, experience, testimonials, navItems |
