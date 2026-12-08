@@ -7,31 +7,44 @@ _Last 50 commits — grouped by conventional commit type._
 
 - **2026-12-07** `7b42e1ce` — length-cap switch and capped count
 - **2026-12-07** `bb48873d` — cap non-list answers server-side
-- **2026-12-06** `f5749616` — add max_words deterministic check and per-trial words count
-- **2026-12-06** `239cc732` — offer the project-query tool by default
-- **2026-12-06** `e71c9279` — add an optional project-query tool, off by default
 
 ### Bug Fixes
 
+- **2026-12-07** `246d1d57` — require a link for every project named, one per line
 - **2026-12-07** `e7c718f8` — length cap handles unbulleted lists, markup and missing links
-- **2026-12-07** `1239c65d` — enforce answer length with closing length limits
 
 ### Tests
 
-- **2026-12-06** `cedf7af4` — drop repeated-link check on heldout4 follow-ups
-- **2026-12-06** `7017ddbc` — fix heldout4 cases found in cold verification
-- **2026-12-06** `fbd21de4` — add heldout4 long-answer set
-- **2026-12-06** `524f7aae` — add a third held-out set weighted to combined lookups
+- **2026-12-07** `578fc317` — add per-project link retention eval for list and follow-up answers
 
 ### Documentation
 
 - **2026-12-07** `f8a5ea7d` — record the server-side length cap and its measurements
 - **2026-12-07** `3c12bfe0` — describe list detection, link choice and cap limits
 - **2026-12-07** `8794e8bc` — record the answer-length fix and its measurements
-- **2026-12-06** `3dd38edd` — record the project-query tool measurement
 
 ### Chores
 
+- **2026-12-07** `0cdbf7b7` — refresh dashboard snapshot
+- **2026-12-07** `61bc0619` — refresh dashboard snapshot
+- **2026-12-07** `50355703` — refresh dashboard snapshot
+- **2026-12-07** `5adbd098` — refresh dashboard snapshot
+- **2026-12-07** `525789d2` — refresh dashboard snapshot
+- **2026-12-07** `3218033e` — refresh dashboard snapshot
+- **2026-12-07** `aa48399e` — refresh dashboard snapshot
+- **2026-12-07** `610777a2` — refresh dashboard snapshot
+- **2026-12-07** `8d36791a` — refresh dashboard snapshot
+- **2026-12-07** `728396e2` — refresh dashboard snapshot
+- **2026-12-07** `46eaf179` — refresh dashboard snapshot
+- **2026-12-07** `a80aed36` — refresh dashboard snapshot
+- **2026-12-07** `1c48e9f6` — refresh dashboard snapshot
+- **2026-12-07** `6e7e23a7` — refresh dashboard snapshot
+- **2026-12-07** `d0f2266e` — refresh dashboard snapshot
+- **2026-12-07** `7aec9008` — refresh dashboard snapshot
+- **2026-12-07** `c277f259` — refresh dashboard snapshot
+- **2026-12-07** `b2629ed6` — refresh dashboard snapshot
+- **2026-12-07** `6f313968` — refresh dashboard snapshot
+- **2026-12-07** `aba1ff0b` — refresh dashboard snapshot
 - **2026-12-07** `d63b2bc1` — pin httpx to the tested version
 - **2026-12-07** `1bdcb285` — refresh dashboard snapshot
 - **2026-12-07** `6b09895d` — refresh dashboard snapshot
@@ -47,27 +60,14 @@ _Last 50 commits — grouped by conventional commit type._
 - **2026-12-07** `48c66b07` — refresh dashboard snapshot
 - **2026-12-07** `b4aff88b` — refresh dashboard snapshot
 - **2026-12-07** `0a602722` — refresh dashboard snapshot
-- **2026-12-07** `def81c85` — refresh dashboard snapshot
-- **2026-12-07** `729d0b78` — refresh dashboard snapshot
-- **2026-12-07** `7e4f78c0` — refresh dashboard snapshot
-- **2026-12-07** `7a99aebb` — refresh dashboard snapshot
-- **2026-12-07** `b88aec5f` — refresh dashboard snapshot
-- **2026-12-07** `2d3de5e5` — raise judge token cap to 1024
-- **2026-12-07** `831fdff7` — refresh dashboard snapshot
-- **2026-12-06** `980d63c3` — refresh dashboard snapshot
-- **2026-12-06** `fc87f333` — refresh dashboard snapshot
-- **2026-12-06** `25218537` — refresh dashboard snapshot
-- **2026-12-06** `d55ea2fc` — refresh dashboard snapshot
-- **2026-12-06** `35657ac5` — refresh dashboard snapshot
-- **2026-12-06** `569b268b` — refresh dashboard snapshot
 
 ### Other
 
+- **2026-12-07** `5d738a10` — Merge pull request #157 from cdcoonce/fix/chat-per-project-links
+- **2026-12-07** `894cd0c5` — Merge remote-tracking branch 'origin/main' into fix/chat-per-project-links
 - **2026-12-07** `0a579b28` — Merge pull request #156 from cdcoonce/chore/pin-lambda-httpx
 - **2026-12-07** `eeaebfa5` — Merge pull request #155 from cdcoonce/feat/chat-length-cap
 - **2026-12-07** `7789ed4a` — Merge commit '6b09895d7967dc2a82857981476e289c5f2245eb' into HEAD
 - **2026-12-07** `3a01f633` — Merge pull request #154 from cdcoonce/feat/chat-detail-length
 - **2026-12-07** `840fac19` — Merge commit '0a602722ebe85d80c47c7a8efeaeb3e10e29d57b' into HEAD
-- **2026-12-06** `21d1388f` — Merge pull request #153 from cdcoonce/feat/chat-project-query-tool
-- **2026-12-06** `9fd7c49e` — Merge commit '569b268b220a3405f67b8acde81a80e5fef1a1d9' into HEAD
 <!-- generated:end -->
