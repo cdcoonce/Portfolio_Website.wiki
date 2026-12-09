@@ -3,71 +3,65 @@
 <!-- generated:start -->
 _Last 50 commits — grouped by conventional commit type._
 
-### Features
-
-- **2026-12-07** `7b42e1ce` — length-cap switch and capped count
-- **2026-12-07** `bb48873d` — cap non-list answers server-side
-
 ### Bug Fixes
 
+- **2026-12-08** `62fcaafe` — correct the migration site count to 67 and the project count to 22
 - **2026-12-07** `246d1d57` — require a link for every project named, one per line
-- **2026-12-07** `e7c718f8` — length cap handles unbulleted lists, markup and missing links
 
 ### Tests
 
 - **2026-12-07** `578fc317` — add per-project link retention eval for list and follow-up answers
 
-### Documentation
-
-- **2026-12-07** `f8a5ea7d` — record the server-side length cap and its measurements
-- **2026-12-07** `3c12bfe0` — describe list detection, link choice and cap limits
-- **2026-12-07** `8794e8bc` — record the answer-length fix and its measurements
-
 ### Chores
 
+- **2026-12-08** `1500d578` — refresh dashboard snapshot
+- **2026-12-08** `69e9a803` — refresh dashboard snapshot
+- **2026-12-08** `1a06a62a` — refresh dashboard snapshot
+- **2026-12-08** `542798fa` — refresh dashboard snapshot
+- **2026-12-08** `afca5368` — refresh dashboard snapshot
+- **2026-12-08** `e3b3bd1e` — refresh dashboard snapshot
+- **2026-12-08** `754545f3` — refresh dashboard snapshot
+- **2026-12-08** `d7135a47` — refresh dashboard snapshot
+- **2026-12-08** `d5424c0e` — refresh dashboard snapshot
+- **2026-12-08** `bafc04e1` — refresh dashboard snapshot
+- **2026-12-08** `7f5d4f0f` — refresh dashboard snapshot
+- **2026-12-08** `97e8f9f4` — refresh dashboard snapshot
+- **2026-12-08** `b7882c8d` — refresh dashboard snapshot
+- **2026-12-08** `5cbb7b1a` — refresh dashboard snapshot
+- **2026-12-08** `b3a8ee91` — refresh dashboard snapshot
+- **2026-12-08** `68d6a71b` — refresh dashboard snapshot
+- **2026-12-08** `4639b892` — refresh dashboard snapshot
+- **2026-12-08** `67840d70` — refresh dashboard snapshot
+- **2026-12-08** `e2ea6f12` — refresh dashboard snapshot
+- **2026-12-08** `f7ad612a` — refresh dashboard snapshot
+- **2026-12-08** `6b679406` — refresh dashboard snapshot
+- **2026-12-08** `39f86877` — refresh dashboard snapshot
+- **2026-12-08** `63fafd9d` — refresh dashboard snapshot
+- **2026-12-08** `1a6c40f8` — refresh dashboard snapshot
+- **2026-12-08** `3c13a7fb` — refresh dashboard snapshot
+- **2026-12-08** `46ccd358` — refresh dashboard snapshot
+- **2026-12-08** `8b545c41` — refresh dashboard snapshot
+- **2026-12-08** `cd92e9cb` — refresh dashboard snapshot
+- **2026-12-08** `e398de4c` — refresh dashboard snapshot
+- **2026-12-08** `402c0a2e` — refresh dashboard snapshot
+- **2026-12-08** `7de39c60` — refresh dashboard snapshot
+- **2026-12-08** `bc415ad6` — refresh dashboard snapshot
+- **2026-12-08** `05a7a687` — refresh dashboard snapshot
+- **2026-12-08** `fa100fa5` — refresh dashboard snapshot
+- **2026-12-08** `c7664d1b` — refresh dashboard snapshot
+- **2026-12-08** `c7394ec1` — refresh dashboard snapshot
+- **2026-12-07** `c28952f2` — refresh dashboard snapshot
+- **2026-12-07** `3956ee5d` — refresh dashboard snapshot
+- **2026-12-07** `f04e9ad0` — refresh dashboard snapshot
+- **2026-12-07** `674477b9` — refresh dashboard snapshot
+- **2026-12-07** `81bb6466` — refresh dashboard snapshot
+- **2026-12-07** `6411a554` — refresh dashboard snapshot
 - **2026-12-07** `0cdbf7b7` — refresh dashboard snapshot
 - **2026-12-07** `61bc0619` — refresh dashboard snapshot
-- **2026-12-07** `50355703` — refresh dashboard snapshot
-- **2026-12-07** `5adbd098` — refresh dashboard snapshot
-- **2026-12-07** `525789d2` — refresh dashboard snapshot
-- **2026-12-07** `3218033e` — refresh dashboard snapshot
-- **2026-12-07** `aa48399e` — refresh dashboard snapshot
-- **2026-12-07** `610777a2` — refresh dashboard snapshot
-- **2026-12-07** `8d36791a` — refresh dashboard snapshot
-- **2026-12-07** `728396e2` — refresh dashboard snapshot
-- **2026-12-07** `46eaf179` — refresh dashboard snapshot
-- **2026-12-07** `a80aed36` — refresh dashboard snapshot
-- **2026-12-07** `1c48e9f6` — refresh dashboard snapshot
-- **2026-12-07** `6e7e23a7` — refresh dashboard snapshot
-- **2026-12-07** `d0f2266e` — refresh dashboard snapshot
-- **2026-12-07** `7aec9008` — refresh dashboard snapshot
-- **2026-12-07** `c277f259` — refresh dashboard snapshot
-- **2026-12-07** `b2629ed6` — refresh dashboard snapshot
-- **2026-12-07** `6f313968` — refresh dashboard snapshot
-- **2026-12-07** `aba1ff0b` — refresh dashboard snapshot
-- **2026-12-07** `d63b2bc1` — pin httpx to the tested version
-- **2026-12-07** `1bdcb285` — refresh dashboard snapshot
-- **2026-12-07** `6b09895d` — refresh dashboard snapshot
-- **2026-12-07** `c45d4147` — refresh dashboard snapshot
-- **2026-12-07** `234a64ad` — refresh dashboard snapshot
-- **2026-12-07** `eef8c700` — refresh dashboard snapshot
-- **2026-12-07** `336c70ab` — refresh dashboard snapshot
-- **2026-12-07** `b15effaa` — refresh dashboard snapshot
-- **2026-12-07** `a8dab46e` — refresh dashboard snapshot
-- **2026-12-07** `5f9d48cd` — refresh dashboard snapshot
-- **2026-12-07** `103fbeb4` — refresh dashboard snapshot
-- **2026-12-07** `c4dc9b84` — refresh dashboard snapshot
-- **2026-12-07** `48c66b07` — refresh dashboard snapshot
-- **2026-12-07** `b4aff88b` — refresh dashboard snapshot
-- **2026-12-07** `0a602722` — refresh dashboard snapshot
 
 ### Other
 
+- **2026-12-08** `78809479` — Merge pull request #158 from cdcoonce/fix/chat-context-count-conflicts
 - **2026-12-07** `5d738a10` — Merge pull request #157 from cdcoonce/fix/chat-per-project-links
 - **2026-12-07** `894cd0c5` — Merge remote-tracking branch 'origin/main' into fix/chat-per-project-links
-- **2026-12-07** `0a579b28` — Merge pull request #156 from cdcoonce/chore/pin-lambda-httpx
-- **2026-12-07** `eeaebfa5` — Merge pull request #155 from cdcoonce/feat/chat-length-cap
-- **2026-12-07** `7789ed4a` — Merge commit '6b09895d7967dc2a82857981476e289c5f2245eb' into HEAD
-- **2026-12-07** `3a01f633` — Merge pull request #154 from cdcoonce/feat/chat-detail-length
-- **2026-12-07** `840fac19` — Merge commit '0a602722ebe85d80c47c7a8efeaeb3e10e29d57b' into HEAD
 <!-- generated:end -->
