@@ -3,17 +3,54 @@
 <!-- generated:start -->
 _Last 50 commits — grouped by conventional commit type._
 
+### Features
+
+- **2026-12-08** `2b2e8477` — record three re-judge passes with the stricter judge
+- **2026-12-08** `ecfbdef2` — record the 2026-12-08 re-judge of the calibration sample
+- **2026-12-08** `ee3d1248` — add rejudge instrument and --judge-verdicts scoring
+- **2026-12-08** `ec48a02f` — score the judge against owner-adjudicated final verdicts
+- **2026-12-08** `37e0e45a` — add model-reviewer labels for the first judge-calibration sample
+- **2026-12-08** `108a7d1c` — add judge-calibration scorer for labeled sheets
+- **2026-12-08** `1d3416c6` — add blinded judge-calibration sampler and first labeling sheet
+
 ### Bug Fixes
 
+- **2026-12-08** `082567cc` — give the judge room to reason and hold it to stated requirements
+- **2026-12-08** `5922f718` — drop the install requirement from the parks hosting rubric
+- **2026-12-08** `ad51be62` — judge reasons before giving its verdict
 - **2026-12-08** `62fcaafe` — correct the migration site count to 67 and the project count to 22
-- **2026-12-07** `246d1d57` — require a link for every project named, one per line
-
-### Tests
-
-- **2026-12-07** `578fc317` — add per-project link retention eval for list and follow-up answers
 
 ### Chores
 
+- **2026-12-11** `c7fd55fd` — exclude generated calibration sheets from Prettier
+- **2026-12-10** `863079be` — refresh dashboard snapshot
+- **2026-12-10** `b7faf34c` — refresh dashboard snapshot
+- **2026-12-10** `68ec32e3` — refresh dashboard snapshot
+- **2026-12-09** `894b97ee` — refresh dashboard snapshot
+- **2026-12-09** `64d92bd7` — refresh dashboard snapshot
+- **2026-12-09** `a0d48fd3` — refresh dashboard snapshot
+- **2026-12-09** `ccc4fc64` — refresh dashboard snapshot
+- **2026-12-09** `cced33ea` — refresh dashboard snapshot
+- **2026-12-09** `b2caee8c` — refresh dashboard snapshot
+- **2026-12-09** `44d8c5e4` — refresh dashboard snapshot
+- **2026-12-09** `22dd6593` — refresh dashboard snapshot
+- **2026-12-09** `10ed5fb7` — refresh dashboard snapshot
+- **2026-12-09** `c104faa9` — refresh dashboard snapshot
+- **2026-12-09** `659f6483` — refresh dashboard snapshot
+- **2026-12-09** `de52a53d` — refresh dashboard snapshot
+- **2026-12-09** `3b42e181` — refresh dashboard snapshot
+- **2026-12-09** `c17b14ab` — refresh dashboard snapshot
+- **2026-12-09** `e765b768` — refresh dashboard snapshot
+- **2026-12-08** `a1ae2f43` — refresh dashboard snapshot
+- **2026-12-08** `8d6b6086` — refresh dashboard snapshot
+- **2026-12-08** `56864830` — refresh dashboard snapshot
+- **2026-12-08** `777288e6` — refresh dashboard snapshot
+- **2026-12-08** `0a31bdb5` — refresh dashboard snapshot
+- **2026-12-08** `11fa098d` — refresh dashboard snapshot
+- **2026-12-08** `8d7297e2` — refresh dashboard snapshot
+- **2026-12-08** `f2341fde` — refresh dashboard snapshot
+- **2026-12-08** `1e2337b7` — refresh dashboard snapshot
+- **2026-12-08** `f8abc19d` — refresh dashboard snapshot
 - **2026-12-08** `1500d578` — refresh dashboard snapshot
 - **2026-12-08** `69e9a803` — refresh dashboard snapshot
 - **2026-12-08** `1a06a62a` — refresh dashboard snapshot
@@ -21,47 +58,10 @@ _Last 50 commits — grouped by conventional commit type._
 - **2026-12-08** `afca5368` — refresh dashboard snapshot
 - **2026-12-08** `e3b3bd1e` — refresh dashboard snapshot
 - **2026-12-08** `754545f3` — refresh dashboard snapshot
-- **2026-12-08** `d7135a47` — refresh dashboard snapshot
-- **2026-12-08** `d5424c0e` — refresh dashboard snapshot
-- **2026-12-08** `bafc04e1` — refresh dashboard snapshot
-- **2026-12-08** `7f5d4f0f` — refresh dashboard snapshot
-- **2026-12-08** `97e8f9f4` — refresh dashboard snapshot
-- **2026-12-08** `b7882c8d` — refresh dashboard snapshot
-- **2026-12-08** `5cbb7b1a` — refresh dashboard snapshot
-- **2026-12-08** `b3a8ee91` — refresh dashboard snapshot
-- **2026-12-08** `68d6a71b` — refresh dashboard snapshot
-- **2026-12-08** `4639b892` — refresh dashboard snapshot
-- **2026-12-08** `67840d70` — refresh dashboard snapshot
-- **2026-12-08** `e2ea6f12` — refresh dashboard snapshot
-- **2026-12-08** `f7ad612a` — refresh dashboard snapshot
-- **2026-12-08** `6b679406` — refresh dashboard snapshot
-- **2026-12-08** `39f86877` — refresh dashboard snapshot
-- **2026-12-08** `63fafd9d` — refresh dashboard snapshot
-- **2026-12-08** `1a6c40f8` — refresh dashboard snapshot
-- **2026-12-08** `3c13a7fb` — refresh dashboard snapshot
-- **2026-12-08** `46ccd358` — refresh dashboard snapshot
-- **2026-12-08** `8b545c41` — refresh dashboard snapshot
-- **2026-12-08** `cd92e9cb` — refresh dashboard snapshot
-- **2026-12-08** `e398de4c` — refresh dashboard snapshot
-- **2026-12-08** `402c0a2e` — refresh dashboard snapshot
-- **2026-12-08** `7de39c60` — refresh dashboard snapshot
-- **2026-12-08** `bc415ad6` — refresh dashboard snapshot
-- **2026-12-08** `05a7a687` — refresh dashboard snapshot
-- **2026-12-08** `fa100fa5` — refresh dashboard snapshot
-- **2026-12-08** `c7664d1b` — refresh dashboard snapshot
-- **2026-12-08** `c7394ec1` — refresh dashboard snapshot
-- **2026-12-07** `c28952f2` — refresh dashboard snapshot
-- **2026-12-07** `3956ee5d` — refresh dashboard snapshot
-- **2026-12-07** `f04e9ad0` — refresh dashboard snapshot
-- **2026-12-07** `674477b9` — refresh dashboard snapshot
-- **2026-12-07** `81bb6466` — refresh dashboard snapshot
-- **2026-12-07** `6411a554` — refresh dashboard snapshot
-- **2026-12-07** `0cdbf7b7` — refresh dashboard snapshot
-- **2026-12-07** `61bc0619` — refresh dashboard snapshot
 
 ### Other
 
+- **2026-12-11** `93d96896` — Merge pull request #159 from cdcoonce/feat/judge-calibration-sample
+- **2026-12-11** `6c0c9b8a` — Merge remote-tracking branch 'origin/main' into feat/judge-calibration-sample
 - **2026-12-08** `78809479` — Merge pull request #158 from cdcoonce/fix/chat-context-count-conflicts
-- **2026-12-07** `5d738a10` — Merge pull request #157 from cdcoonce/fix/chat-per-project-links
-- **2026-12-07** `894cd0c5` — Merge remote-tracking branch 'origin/main' into fix/chat-per-project-links
 <!-- generated:end -->
