@@ -15,6 +15,7 @@ _Last 50 commits — grouped by conventional commit type._
 
 ### Bug Fixes
 
+- **2026-12-11** `41698fee` — length cap cuts at sentence ends before markdown openers and no longer exempts single-link prose
 - **2026-12-08** `082567cc` — give the judge room to reason and hold it to stated requirements
 - **2026-12-08** `5922f718` — drop the install requirement from the parks hosting rubric
 - **2026-12-08** `ad51be62` — judge reasons before giving its verdict
@@ -22,6 +23,10 @@ _Last 50 commits — grouped by conventional commit type._
 
 ### Chores
 
+- **2026-12-11** `816e95a6` — refresh dashboard snapshot
+- **2026-12-11** `63038d1c` — refresh dashboard snapshot
+- **2026-12-11** `8da2b782` — refresh dashboard snapshot
+- **2026-12-11** `afa03d6e` — refresh dashboard snapshot
 - **2026-12-11** `c7fd55fd` — exclude generated calibration sheets from Prettier
 - **2026-12-10** `863079be` — refresh dashboard snapshot
 - **2026-12-10** `b7faf34c` — refresh dashboard snapshot
@@ -51,16 +56,11 @@ _Last 50 commits — grouped by conventional commit type._
 - **2026-12-08** `f2341fde` — refresh dashboard snapshot
 - **2026-12-08** `1e2337b7` — refresh dashboard snapshot
 - **2026-12-08** `f8abc19d` — refresh dashboard snapshot
-- **2026-12-08** `1500d578` — refresh dashboard snapshot
-- **2026-12-08** `69e9a803` — refresh dashboard snapshot
-- **2026-12-08** `1a06a62a` — refresh dashboard snapshot
-- **2026-12-08** `542798fa` — refresh dashboard snapshot
-- **2026-12-08** `afca5368` — refresh dashboard snapshot
-- **2026-12-08** `e3b3bd1e` — refresh dashboard snapshot
-- **2026-12-08** `754545f3` — refresh dashboard snapshot
 
 ### Other
 
+- **2026-12-11** `ff9569ac` — Merge pull request #160 from cdcoonce/fix/length-cap-trim
+- **2026-12-11** `f0372957` — Merge remote-tracking branch 'origin/main' into fix/length-cap-trim
 - **2026-12-11** `93d96896` — Merge pull request #159 from cdcoonce/feat/judge-calibration-sample
 - **2026-12-11** `6c0c9b8a` — Merge remote-tracking branch 'origin/main' into feat/judge-calibration-sample
 - **2026-12-08** `78809479` — Merge pull request #158 from cdcoonce/fix/chat-context-count-conflicts
