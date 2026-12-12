@@ -5,6 +5,9 @@ _Last 50 commits — grouped by conventional commit type._
 
 ### Features
 
+- **2026-12-12** `f4197fb3` — let detail answers run to about 250 words
+- **2026-12-12** `4cb53684` — run with the length cap off by default, add --length-cap
+- **2026-12-12** `2134bf13` — turn the length cap off by default and raise MAX_TOKENS to 2048
 - **2026-12-12** `19e3f74e` — look projects up by title in query_projects
 
 ### Bug Fixes
@@ -24,6 +27,10 @@ _Last 50 commits — grouped by conventional commit type._
 
 ### Chores
 
+- **2026-12-12** `86404320` — refresh dashboard snapshot
+- **2026-12-12** `452ed72a` — refresh dashboard snapshot
+- **2026-12-12** `34357447` — refresh dashboard snapshot
+- **2026-12-12** `09cd9540` — refresh dashboard snapshot
 - **2026-12-12** `10d74575` — refresh dashboard snapshot
 - **2026-12-12** `5f6dfdff` — refresh dashboard snapshot
 - **2026-12-12** `37f3b5da` — refresh dashboard snapshot
@@ -44,18 +51,12 @@ _Last 50 commits — grouped by conventional commit type._
 - **2026-12-11** `8da2b782` — refresh dashboard snapshot
 - **2026-12-11** `afa03d6e` — refresh dashboard snapshot
 - **2026-12-11** `c7fd55fd` — exclude generated calibration sheets from Prettier
-- **2026-12-10** `863079be` — refresh dashboard snapshot
-- **2026-12-10** `b7faf34c` — refresh dashboard snapshot
-- **2026-12-10** `68ec32e3` — refresh dashboard snapshot
-- **2026-12-09** `894b97ee` — refresh dashboard snapshot
-- **2026-12-09** `64d92bd7` — refresh dashboard snapshot
-- **2026-12-09** `a0d48fd3` — refresh dashboard snapshot
-- **2026-12-09** `ccc4fc64` — refresh dashboard snapshot
-- **2026-12-09** `cced33ea` — refresh dashboard snapshot
-- **2026-12-09** `b2caee8c` — refresh dashboard snapshot
 
 ### Other
 
+- **2026-12-12** `7ae853f1` — Merge pull request #165 from cdcoonce/feat/remove-length-cap
+- **2026-12-12** `40615931` — Merge remote-tracking branch 'origin/main' into feat/remove-length-cap
+- **2026-12-12** `64e62f75` — revert(chat): keep the original detail-answer wording; longer limits made answers run away
 - **2026-12-12** `c0d560e6` — Merge pull request #164 from cdcoonce/feat/project-title-lookup
 - **2026-12-12** `01ce8e22` — Merge remote-tracking branch 'origin/main' into feat/project-title-lookup
 - **2026-12-12** `edca4aaf` — Merge pull request #163 from cdcoonce/fix/energy-pipeline-link
@@ -66,5 +67,4 @@ _Last 50 commits — grouped by conventional commit type._
 - **2026-12-11** `ff9569ac` — Merge pull request #160 from cdcoonce/fix/length-cap-trim
 - **2026-12-11** `f0372957` — Merge remote-tracking branch 'origin/main' into fix/length-cap-trim
 - **2026-12-11** `93d96896` — Merge pull request #159 from cdcoonce/feat/judge-calibration-sample
-- **2026-12-11** `6c0c9b8a` — Merge remote-tracking branch 'origin/main' into feat/judge-calibration-sample
 <!-- generated:end -->
