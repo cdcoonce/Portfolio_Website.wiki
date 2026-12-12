@@ -3,26 +3,32 @@
 <!-- generated:start -->
 _Last 50 commits — grouped by conventional commit type._
 
-### Features
-
-- **2026-12-08** `2b2e8477` — record three re-judge passes with the stricter judge
-- **2026-12-08** `ecfbdef2` — record the 2026-12-08 re-judge of the calibration sample
-- **2026-12-08** `ee3d1248` — add rejudge instrument and --judge-verdicts scoring
-- **2026-12-08** `ec48a02f` — score the judge against owner-adjudicated final verdicts
-- **2026-12-08** `37e0e45a` — add model-reviewer labels for the first judge-calibration sample
-- **2026-12-08** `108a7d1c` — add judge-calibration scorer for labeled sheets
-- **2026-12-08** `1d3416c6` — add blinded judge-calibration sampler and first labeling sheet
-
 ### Bug Fixes
 
+- **2026-12-11** `cadf26a2` — give the judge the whole knowledge base, rubric over source
+- **2026-12-11** `d752c23f` — ground the judge in each case's source material
 - **2026-12-11** `41698fee` — length cap cuts at sentence ends before markdown openers and no longer exempts single-link prose
-- **2026-12-08** `082567cc` — give the judge room to reason and hold it to stated requirements
-- **2026-12-08** `5922f718` — drop the install requirement from the parks hosting rubric
-- **2026-12-08** `ad51be62` — judge reasons before giving its verdict
-- **2026-12-08** `62fcaafe` — correct the migration site count to 67 and the project count to 22
+
+### Tests
+
+- **2026-12-11** `654863a9` — rule two housing calibration items fail on knowledge-base errors
+- **2026-12-11** `67db33bd` — replace calibration passes with whole-knowledge-base judge runs
+- **2026-12-11** `a0c98eaa` — record source-grounded judge calibration passes
 
 ### Chores
 
+- **2026-12-11** `9ff4829c` — refresh dashboard snapshot
+- **2026-12-11** `614f12eb` — refresh dashboard snapshot
+- **2026-12-11** `c33e79e0` — refresh dashboard snapshot
+- **2026-12-11** `1c99dfc6` — refresh dashboard snapshot
+- **2026-12-11** `ffe74def` — refresh dashboard snapshot
+- **2026-12-11** `0077a393` — refresh dashboard snapshot
+- **2026-12-11** `2e11e531` — refresh dashboard snapshot
+- **2026-12-11** `39b5b346` — refresh dashboard snapshot
+- **2026-12-11** `40551bcb` — refresh dashboard snapshot
+- **2026-12-11** `58006d93` — refresh dashboard snapshot
+- **2026-12-11** `07a924e7` — refresh dashboard snapshot
+- **2026-12-11** `f19e2a2f` — refresh dashboard snapshot
 - **2026-12-11** `816e95a6` — refresh dashboard snapshot
 - **2026-12-11** `63038d1c` — refresh dashboard snapshot
 - **2026-12-11** `8da2b782` — refresh dashboard snapshot
@@ -49,19 +55,13 @@ _Last 50 commits — grouped by conventional commit type._
 - **2026-12-08** `a1ae2f43` — refresh dashboard snapshot
 - **2026-12-08** `8d6b6086` — refresh dashboard snapshot
 - **2026-12-08** `56864830` — refresh dashboard snapshot
-- **2026-12-08** `777288e6` — refresh dashboard snapshot
-- **2026-12-08** `0a31bdb5` — refresh dashboard snapshot
-- **2026-12-08** `11fa098d` — refresh dashboard snapshot
-- **2026-12-08** `8d7297e2` — refresh dashboard snapshot
-- **2026-12-08** `f2341fde` — refresh dashboard snapshot
-- **2026-12-08** `1e2337b7` — refresh dashboard snapshot
-- **2026-12-08** `f8abc19d` — refresh dashboard snapshot
 
 ### Other
 
+- **2026-12-12** `82752ef1` — Merge pull request #161 from cdcoonce/fix/judge-source-grounding
+- **2026-12-12** `49b683db` — Merge remote-tracking branch 'origin/main' into fix/judge-source-grounding
 - **2026-12-11** `ff9569ac` — Merge pull request #160 from cdcoonce/fix/length-cap-trim
 - **2026-12-11** `f0372957` — Merge remote-tracking branch 'origin/main' into fix/length-cap-trim
 - **2026-12-11** `93d96896` — Merge pull request #159 from cdcoonce/feat/judge-calibration-sample
 - **2026-12-11** `6c0c9b8a` — Merge remote-tracking branch 'origin/main' into feat/judge-calibration-sample
-- **2026-12-08** `78809479` — Merge pull request #158 from cdcoonce/fix/chat-context-count-conflicts
 <!-- generated:end -->
