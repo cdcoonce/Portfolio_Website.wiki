@@ -47,6 +47,7 @@ classDiagram
         +_system_argument()
         +_call_model()
         +_capped_reply()
+        +_final_answer()
         +respond()
         +_respond_with_tools()
         +_run_tool()
