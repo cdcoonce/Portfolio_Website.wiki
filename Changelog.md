@@ -5,6 +5,7 @@ _Last 50 commits — grouped by conventional commit type._
 
 ### Bug Fixes
 
+- **2026-12-12** `ed6f935f` — state the housing panel's own ZIP-code area count
 - **2026-12-11** `cadf26a2` — give the judge the whole knowledge base, rubric over source
 - **2026-12-11** `d752c23f` — ground the judge in each case's source material
 - **2026-12-11** `41698fee` — length cap cuts at sentence ends before markdown openers and no longer exempts single-link prose
@@ -17,6 +18,7 @@ _Last 50 commits — grouped by conventional commit type._
 
 ### Chores
 
+- **2026-12-12** `37f3b5da` — refresh dashboard snapshot
 - **2026-12-11** `9ff4829c` — refresh dashboard snapshot
 - **2026-12-11** `614f12eb` — refresh dashboard snapshot
 - **2026-12-11** `c33e79e0` — refresh dashboard snapshot
@@ -52,12 +54,10 @@ _Last 50 commits — grouped by conventional commit type._
 - **2026-12-09** `3b42e181` — refresh dashboard snapshot
 - **2026-12-09** `c17b14ab` — refresh dashboard snapshot
 - **2026-12-09** `e765b768` — refresh dashboard snapshot
-- **2026-12-08** `a1ae2f43` — refresh dashboard snapshot
-- **2026-12-08** `8d6b6086` — refresh dashboard snapshot
-- **2026-12-08** `56864830` — refresh dashboard snapshot
 
 ### Other
 
+- **2026-12-12** `663ccfb6` — Merge pull request #162 from cdcoonce/fix/housing-zip-count-wording
 - **2026-12-12** `82752ef1` — Merge pull request #161 from cdcoonce/fix/judge-source-grounding
 - **2026-12-12** `49b683db` — Merge remote-tracking branch 'origin/main' into fix/judge-source-grounding
 - **2026-12-11** `ff9569ac` — Merge pull request #160 from cdcoonce/fix/length-cap-trim

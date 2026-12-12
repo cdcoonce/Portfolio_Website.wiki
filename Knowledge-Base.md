@@ -26,7 +26,7 @@ These Markdown files are loaded into the Lambda chat agent's context window.
 | `electricity-consumption.md` | 534 | Electricity Consumption Analysis |
 | `energy-analytics-pipeline.md` | 480 | Energy Analytics Pipeline with Dagster |
 | `global-co2-emissions.md` | 550 | Global CO₂ Emissions Analysis |
-| `housing-affordability.md` | 1,692 | Housing Affordability & Commute Trade-Off Analysis |
+| `housing-affordability.md` | 1,710 | Housing Affordability & Commute Trade-Off Analysis |
 | `manufacturing-downtime.md` | 582 | Manufacturing Downtime Analysis |
 | `motor-vehicle-thefts.md` | 540 | Motor Vehicle Thefts Analysis |
 | `national-parks-analysis.md` | 653 | National Parks Visitation Analysis |
@@ -44,5 +44,5 @@ These Markdown files are loaded into the Lambda chat agent's context window.
 | `wine-quality.md` | 683 | Wine Quality Analysis |
 | `world-happiness.md` | 583 | World Happiness Dashboard |
 
-**Total:** 25 files · 15,965 words
+**Total:** 25 files · 15,983 words
 <!-- generated:end -->
